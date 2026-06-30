@@ -1,0 +1,3636 @@
+R
+R DD 25
+R DD 50
+R Lib HFA Inhaler
+R Loc 150
+R-Cin
+R-Cin 150
+R-Cin 300
+R-Cin 450
+R-Cin 600
+R-Cin Suspension
+R-cinex
+R-Cinex 600
+R-Cinex E
+R-Cinex EZ
+R-Cinex Kid
+R-Cinex Z
+R-Cinex Z Kid
+R-DIN
+r-Fos
+R-LEK-D
+R-LOC 150
+R-LOC 150 TABLETS
+R-LOC 300 TABLETS
+R-LOC D TABLETS
+R-LOC INJECTION
+R-OMEZ
+R-OMICRON
+R-PPi 20 TABLETS (EXPORT)
+R-Salbutamol Sulphate IHS (In House)
+R. T. CURE 150 TABLETS
+R1CHDOL TABLETS
+RA-CANDESARTAN
+RAAHAT
+RAASAR ? AM
+RAASAR ? H
+RABAZIO 20
+RABAZIO DSR CAPSULE
+RABEBLOC 20
+RABEDEAL
+RABEDONE -DSR
+RABEFIC
+RABEFIT-20
+RABEGASTRIN
+Rabekind 20
+RABEKIND DSR
+RABEKIND-20
+RABEKIND-DSR
+RABEKIND-PLUS
+RABELAR -HP
+RABELAR D
+RABELAR-D
+RABELOC 20
+RABELOC RD
+RABEM Injection
+Rabemac 10
+RABEMAC 10
+Rabemac 20
+RABEMAC 20
+Rabemac DSR
+RABEMAC DSR
+RABENIX-20 TABLETS
+RABENIX-A
+RABENIX-D
+RABENIX-DSR
+RABENIX-IT
+RABENIX-L
+RABEPARZOLE(EC)&LEVOSULPIRIDE(SR )CAPSULES
+Rabepep
+RABEPER - D
+RABEPP
+Rabepral 20
+RABEPRANE 20
+RABEPRAZ
+RABEPRAZOL 20 mg (Rabeprazole Enteric Coated Tablets 20 mg)
+RABEPRAZOL SODICO 20 MG
+Rabeprazole
+RABEPRAZOLE
+Rabeprazole  Sodium (EC) & Levosulpiride (SR) Capsules
+Rabeprazole (EC) & Domperidone (SR) Capsules
+Rabeprazole (EC) & Itropride (SR) Capsules
+Rabeprazole (EC) & Levosulpride (SR) Capsules
+Rabeprazole (EC) and Itopride (SR) Capsules
+Rabeprazole & Aceclofenac  Capsules
+Rabeprazole & Domperidone
+Rabeprazole & Domperidone (SR) Capsules
+Rabeprazole & Domperidone Capsules
+Rabeprazole & Domperidone Sustained Released Capsules
+Rabeprazole & Domperidone Tablets
+RABEPRAZOLE & DOMPERIDONE TABLETS
+RABEPRAZOLE + DOMPERIDONE
+RABEPRAZOLE 15% PELLETS
+Rabeprazole 20 mg & Domperidone 30 mg Capsules
+Rabeprazole 20 mg & Levosulpride 75 mg Capsules
+RABEPRAZOLE 20mg+ LEVOSULPRIDE 75mg SR PELLETS w/w
+RABEPRAZOLE 20mg+ACECLOFENAC 200mg SR PELLETS w/w
+RABEPRAZOLE 20mg+DOMPERIDONE 10mg PELLETS w/w
+RABEPRAZOLE 20mg+DOMPERIDONE 30mg SR PELLETS w/w
+RABEPRAZOLE 20mg+ITOPRIDE 150mg SR PELLETS w/w
+RABEPRAZOLE 8.5 % PELLETS
+RABEPRAZOLE ADVANCED 20 (EXPORT)
+Rabeprazole and Domperidone Tablets
+Rabeprazole and Levosulpride Capsules
+RABEPRAZOLE ENTERIC COATED & DOMPERIDONE SUSTAINED RELEASE CAPSULES
+Rabeprazole gastro-resistant  Tablets I.P. 20mg                                                 Tablets  I.P.
+Rabeprazole Gastro-Resistant Tablets IP 20 mg
+Rabeprazole GH 10 mg
+Rabeprazole GH 20 mg
+Rabeprazole Injection
+Rabeprazole Mylan 10 mg
+Rabeprazole Mylan 20 mg
+Rabeprazole sodium
+Rabeprazole Sodium
+RABEPRAZOLE SODIUM
+Rabeprazole sodium  Injection 20 mg ( lyophilized)
+RABEPRAZOLE SODIUM ,DOMPERIDONE
+Rabeprazole Sodium (E.C.) and Domperidone  (S. R.)  Capsules
+Rabeprazole Sodium (EC) & Domperidone (IR)
+RABEPRAZOLE SODIUM (EC) & DOMPERIDONE (SR) CAPSULES
+RABEPRAZOLE SODIUM (EC) & LEVOSULPIRIDE (SR) CAPSULES
+RABEPRAZOLE SODIUM (EC) & LEVOSULPRIDE (SR) CAPSULE
+RABEPRAZOLE SODIUM (EC) AND ITOPRIDE HCL (SR) CAPSULES
+RABEPRAZOLE SODIUM (EC)&DOMPERIDONE(SR)CAPSULES
+Rabeprazole sodium (enteric coated )&Domperidone (sustained Release )Capsules
+RABEPRAZOLE SODIUM (ENTERIC COATED)& DOMPERIDONE (SUSTAINED RELEASE) CAPSULES
+Rabeprazole Sodium (ER)20mg and Levosulpiride (SR) 75mgCapsules
+Rabeprazole Sodium (Gastro-Resistant Pellets) and Domperidone (Prolonged Release Pellets) Capsules
+Rabeprazole Sodium & Domperidone Capsules
+Rabeprazole Sodium & Domperidone SR Capsules
+Rabeprazole Sodium & Domperidone tablets
+Rabeprazole Sodium & Itopride HCl Capsule
+Rabeprazole Sodium & Levosulpiride Capsules 20/75 mg
+Rabeprazole Sodium 20 mg Tablets IP
+Rabeprazole sodium 20mg (EC) and Domperidone 30 mg (SR) Capsules
+Rabeprazole Sodium 20mg (EC) and Itopride (SR) 150mg Capsules
+Rabeprazole Sodium 20mg and Domperidone 10mg Tablets
+Rabeprazole sodium 40mg  and Domperidone 30 mg  Capsules
+Rabeprazole Sodium and Domperidone (SR) Capsules
+Rabeprazole Sodium and Domperidone Capsules
+Rabeprazole Sodium And Domperidone Capsules
+Rabeprazole Sodium and Domperidone Tablets
+Rabeprazole Sodium and Levosulpiride SR  Capsules
+Rabeprazole Sodium and Levosulpiride Sustained Release Capsules
+Rabeprazole Sodium enteric coated & Aceclofenac  Sustained release Capsules
+Rabeprazole Sodium Enteric Coated and Domperidone  Sustained Release  Capsules
+Rabeprazole Sodium Enteric Coated and Domperidone Sustained Release Capsules
+Rabeprazole Sodium for I.V. Injection  20mg(Lyophilised)
+Rabeprazole Sodium for I.V. Injection (Lyophilised)
+Rabeprazole Sodium For Injection
+Rabeprazole Sodium for Injection (Lyophilised)
+Rabeprazole Sodium Gastro-resistant and Domperidone Prolonged Release Capsules
+Rabeprazole Sodium Gastro-resistant and Levosulpiride Prolonged release Capsules
+Rabeprazole Sodium Gastro-Resistant Mylan 20 mg
+Rabeprazole Sodium Hydrate
+RABEPRAZOLE SODIUM HYDRATE USP
+Rabeprazole sodium injection
+Rabeprazole Sodium Injection (lyophilized)
+Rabeprazole Sodium Injection (Lyophilized) Sterile Single Dose Vial
+Rabeprazole sodium injection 20 mg
+Rabeprazole sodium injection 20 mg Razep
+RABEPRAZOLE SODIUM IP
+rabeprazole sodium with levosulpiride capsules
+RABEPRAZOLE SODIUM, ITOPRIDE HCl
+RABEPRAZOLE SODIUM, LEVOSULPIRIDE
+Rabeprazole sodium,Acecolfenac(SR)Capsules
+Rabeprazole sodium,Itopride (SR)Capsules
+RABEPRAZOLE SODIUM(GASTRO RESISTANT) & ITOPRIDE HYDROCHLORIDE(PROLONG RELEASE)
+RABEPRAZOLE SODIUM(GASTRO RESISTANT) & ITOPRIDE HYDROCHLORIDE(PROLONG RELEASE) CAPSULES I.P
+Rabeprazole Tablets IP
+Rabeprazole Tablets IP 10 mg
+Rabeprazole Tablets IP 20 mg
+Rabeprazole Tablets IP 20mg
+Rabeprazole-DRLA 10mg
+Rabeprazole-DRLA 20mg
+Rabeprazole+Livosulpride
+RABEPRAZOLNATRIUM MYLAN 10 mg
+RABEPRAZOLNATRIUM MYLAN 20 mg
+Rabeprazolo Mylan generics 10mg
+Rabeprazolo Mylan generics 20mg
+RABEPRO
+RABEPUMP-10
+RABEPUMP-20
+RABERA-DSR CAPSULES
+RABESIME
+Rabest - 10
+Rabest - D hf
+Rabest -20
+Rabest -LS Capsules
+Rabest- D
+Rabest-D Tablets
+Rabest-DSR Capsules
+RABETO
+RABETO - 40
+RABETO 20
+RABETRAL 150 mg (For PFIZER Asia Manufacturing Ltd)
+RABETRAL 300 mg (For PFIZER Asia Manufacturing Ltd)
+RABETRAL HCT 150 / 12.5 mg (For PFIZER Asia Manufacturing Ltd)
+RABETRAL HCT 300 / 12.5 mg (For PFIZER Asia Manufacturing Ltd)
+RABEX
+RABEXX
+Rabez 20
+RABEZOL
+RABI 10
+RABI 20
+Rabicid 20
+Rabicip - 20
+Rabicip 20
+RABICIP-10
+RABICIP-20
+RABIDEF
+Rabidef-D
+Rabidone Tablets
+Rabifast - 20
+Rabifast -DSR
+Rabifast-XL Capsule
+Rabifix 20
+RABIGEM 10 MG TABLET (EXPORT)
+RABIGEM 20 MG TABLETS (EXPORT)
+Rabinol 20
+RABIPAM
+Rabiplus D Capsule
+RABIROS 20
+Rabiros D
+RABISAR-LS
+Rabisive LSR
+RABISPICE-20
+RABISPICE-L
+RABISWIFT
+RABISWIFT 1 0m g
+RABITERO
+RABIUM - DSR
+RABIUM PLUS
+Rabium-DSR
+RABIUM?10
+RABIUM?20
+RABIVANCE (EXPORT)
+Rabizena 20
+RABIZOL ? 10
+Rablet -D
+RABLET-B
+RABOL
+RABOL-D
+RABONIX
+RABOSAC
+Rabotide Fast
+RABRIK
+RABROSE-Forte
+RABROSE-I
+RABROSE-L
+RABSHIL
+RABSTAY-DSR
+Rabsules-D Capsules
+Rabtas-20
+RABTAS-D
+RABTOTAL
+RABWEL Tablets
+RABZAK 20
+Rabzer DSR
+Rabzer L
+RABZOL
+RABZOLE-20
+RACECADOTRI L - IP / Ph.Eur / BP
+RACECADOTRIL - Ph.Eur / BP/IP
+RACECADOTRIL - Ph.Eur/BP/IP
+RACECADOTRIL 1% GRANULES
+Racecadotril 100mg capsules
+RACECADOTRIL 3%.GRANULES
+RACECORE
+Racecoril
+RACEDOT
+Racedot 10
+RACEF
+RACER-20
+Racezine
+Racezine-AX
+RACIGYL - SB
+RACIL 5000
+Racilox (Ampicillin 250 mg & Cloxacillin 250 mg Capsule)
+Raciper 20
+RACIPER 20
+Raciper 40
+RACIPER 40
+Raciper D
+Raciper Plus
+RACITAM
+RACLONAC
+RACLOT
+RACLOX
+RACODIL
+Racser Cream, Metacain DS
+Racser Viscous
+RACTOPAMINE HYDROCLORIDE
+RACYCLINE
+RADIDOPHEN SOFT GELATIN CAPSULES 200MG
+RADIKSOBA-ZOMMER
+Rado
+RADOFEN SPRAY
+RADOL
+RADOTIL 100
+RADS-MR
+Radzil 10
+Radzil 15
+Radzil 5
+RAFOMISOLE FORTE
+Rafomisole Forte Suspension
+RAFONIDE
+RAFOTAX
+RAFOX 2.5 Percent Drench     					    (FOR VETERINARY USE)
+RAFOX G 3 Percent DRENCH                			(FOR VETERINARY USE)
+Rafoxanide & Levamisole
+Rafoxanide & Levamisole Hcl Suspension
+RAFOXANIDE & LEVAMISOLE HYDROCHLORIDE SUSPENSION
+Rafoxanide 1.5% & Levamisole HCl 1.5% suspension
+Rafoxanide 1gm & Levamisole HCl 1gm Bolus
+Rafoxin-2000
+RAFOXOL
+RAFOXOL FORTE
+Rafoxsia A susp
+Rafoxsia Susp
+Rafoxsia T Oral  susp
+Rafoxsia-L Susp
+RAFREE
+RAFSOLE suspension
+RAFSOLE-DS suspension
+RAFSOLR-DSR suspension
+RAHMAEFFER
+Raika-G, Rakshak
+RAINBOVIT
+RAIZAR
+RAIZAR  20
+RAIZAR 1 0
+Rajampi (Ampicillin Capsules BP 250 mg)
+RAJAN ARTEMETHER & LUMEFANTRINE 80/480 TABLETS
+RAJAN ERYTHROMYCIN 500 TABLETS
+RAJAN OMEPRAZOLE 20 CAPSULES
+Rajanigandha
+Rajbindu
+RAJNISH LOTION
+Rakshak
+RALAK PLUS
+RALDOL
+RALDOL RHUME ENFANT SYRUP
+RALEF 120
+RALEF 60
+RALEF 90
+RALFATE
+Ralista
+RALLY EXTRA GEL
+RALLY EXTRA TABLET
+RALOXIFENE ZYDUS 60MG COMPRIME PELLICULE
+RALOXIFENO COMBIX 60mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG
+Raloxifine Hydrochloride
+RALROX - 150 / Roxithromycin Tablets
+RALROX - 300/ Roxithromycin Tablets
+Ralteg 10
+Ralteg 15
+Ralteg 20
+RALZAL
+RALZINE
+Ralzine AX Syrup
+Ramace
+RAMAPIL 20
+RAMAPRIL
+RAMAPRIL AND HYDROCHLOROTHIOZIDE TABLETS
+RAMAPRIL-I.P.2.5MG
+RAMCLOFORTE
+Ramcor  H 5
+Ramcor - 2.5
+Ramcor - 5
+Ramcor 1.25
+Ramcor 10
+Ramcor 2.5
+Ramcor 5
+Ramcor A 1.25 Capsules
+Ramcor H 2.5
+Ramcor H2.5
+Ramcor H5
+Ramcor L 25/2.5
+Ramcor L 25/5
+Ramcor L 50/5
+RAMEFERON B-12 SYRUP
+RAMELTEON - IH
+RAMELTEON TABLET 8 mg
+RAMEON
+RAMEY 10 TABLETS
+RAMEY 2.5
+RAMEY 2.5 TABLETS
+RAMEY 5
+Ramezol
+Ramicip
+Ramicol
+RAMIDEAL
+RAMIDEAL 5
+RAMIDEAL-H
+RAMIDEX EYE DROPS
+RAMIDIL 10
+RAMIDIL 2.5
+RAMIDIL 5
+RAMIHART-H 5
+RAMIL ? 1.25
+RAMIL ? 2.5
+RAMIL ? 5
+RAMIL 10 TABLETS
+RAMIL 2.5 TABLETS
+RAMIL 5 TABLETS
+RamiLich 10mg Tablets
+RamiLich 2.5mg tablets
+RamiLich 2.5mg/12.5mg Tablets
+RamiLich 5mg Tablets
+RamiLich 5mg/25mg Tablets
+Ramipirl Generis 1,25 mg capsules
+Ramipirl Generis 10 mg capsules
+Ramipirl Generis 2,5 mg capsules
+Ramipirl Generis 5 mg capsules
+Ramipirl Labesfal 1,25 mg capsules
+Ramipirl Labesfal 10 mg capsules
+Ramipirl Labesfal 2,5 mg capsules
+Ramipirl Labesfal 5 mg capsules
+RAMIPR1L TABLETS IP 2.5 MG
+Ramipres - 5
+RAMIPRES -H 2.5 MG
+Ramipres 1.25
+RAMIPRES 1.25
+RAMIPRES 10
+Ramipres 2.5
+RAMIPRES 2.5
+RAMIPRES 2.5 mg
+Ramipres 5
+RAMIPRES 5
+RAMIPRES 5 MG
+Ramipres- 2.5
+Ramipres- 5
+RAMIPRES-10
+RAMIPRES-2.5
+RAMIPRES-H
+Ramipres-H 2.5 mg
+RAMIPREX PLUS CAPSULES 2.5 MG (For Export)
+RAMIPREX PLUS CAPSULES 5MG (For Export)
+Ramipril
+RAMIPRIL
+ramipril & hydrochlorothiazide
+Ramipril & Hydrochlorothiazide Tablet IP
+Ramipril + Hydrochlorothiazide
+RAMIPRIL 1.25 BIOTECH
+Ramipril 1.25 mg Capsules
+RAMIPRIL 10 BIOTECH
+Ramipril 10 mg and Amlodipine Besylate 5 mg tablets
+Ramipril 10 mg Capsules
+RAMIPRIL 10mg CAPSULES
+Ramipril 10mg Tablets
+RAMIPRIL 2.5 BIOTECH
+Ramipril 2.5 mg and Hydrochlorothiazide 12.5 mg Tablets
+Ramipril 2.5 mg and Losartan 50 mg tablets
+Ramipril 2.5 mg Atorvastatin 20mg tablets
+Ramipril 2.5 mg Capsules
+Ramipril 2.5mg and Hydrochlorothiazide 12.5mg Tablets
+Ramipril 2.5mg Tablets
+RAMIPRIL 5 BIOTECH
+Ramipril 5 mg and Amlodipine Besylate 5 mg tablets
+Ramipril 5 mg and Losartan 50 mg tablets
+Ramipril 5 mg and Telmisartan 40 mg tablets
+Ramipril 5 mg Atorvastatin 20mg tablets
+Ramipril 5 mg capsules
+Ramipril 5 mg Tablets
+Ramipril 5mg Tablets
+RAMIPRIL AND HYDROCHLOROTHIAZIDE MYLAN 5mg/25mg
+Ramipril and Hydrochlorothiazide Tablets
+Ramipril and Hydrochlorothiazide Tablets 2.5 mg/ 12.5 mg
+Ramipril and Hydrochlorothiazide Tablets 2.5mg/12.5mg
+RAMIPRIL AND HYDROCHLOROTHIAZIDE TABLETS 5/12.5 MG
+RAMIPRIL AND HYDROCHLOROTHIAZIDE TABLETS 5/25 MG
+Ramipril and Hydrochlorothiazide Tablets 5mg/25mg
+RAMIPRIL ARROW GENERIQUES 1.25 mg
+RAMIPRIL ARROW GENERIQUES 2.5 mg
+RAMIPRIL ARROW GENERIQUES 5 mg
+Ramipril Aurobindo 1,25 mg
+RAMIPRIL Aurobindo 1,25 mg capsulas (For Aurobindo Pharma-Portugal)
+RAMIPRIL AUROBINDO 1.25 mg
+Ramipril Aurobindo 1.25 mg capsula (For Aurobindo Pharma-Portugal)
+RAMIPRIL AUROBINDO 10 mg
+RAMIPRIL AUROBINDO 10 mg (For Aurobindo Pharma (Italia) Srl)
+Ramipril Aurobindo 10 mg (For Aurobindo Pharma Malta Ltd)
+Ramipril Aurobindo 10 mg capsula (For Aurobindo Pharma-Portugal)
+RAMIPRIL Aurobindo 10 mg capsulas (For Aurobindo Pharma-Portugal)
+RAMIPRIL AUROBINDO 10 mg comprimidos EFG (For Laboratorios Aurobindo, S.L)
+Ramipril Aurobindo 10 mg Tabletten (For Aurobindo Pharma GmbH)
+RAMIPRIL AUROBINDO 2.5 mg
+Ramipril Aurobindo 2.5 mg capsula (For Aurobindo Pharma-Portugal)
+Ramipril Aurobindo 2.5 mg Tabletten (For Aurobindo Pharma GmbH)
+RAMIPRIL AUROBINDO 5 mg
+RAMIPRIL AUROBINDO 5 mg (For Aurobindo Pharma (Italia) Srl)
+Ramipril Aurobindo 5 mg (For Aurobindo Pharma Malta Ltd)
+Ramipril Aurobindo 5 mg capsula (For Aurobindo Pharma-Portugal)
+RAMIPRIL Aurobindo 5 mg capsulas (For Aurobindo Pharma-Portugal)
+RAMIPRIL AUROBINDO 5 mg comprimidos EFG (For Laboratorios Aurobindo, S.L)
+Ramipril Aurobindo 5 mg Tabletten (For Aurobindo Pharma GmbH)
+RAMIPRIL AUROVITAS 10 mg
+Ramipril Aurovitas 2,5 mg
+RAMIPRIL BETA 10
+RAMIPRIL BETA 2.5
+RAMIPRIL BETA 5
+RAMIPRIL BETA COMP 2.5/ 12.5
+RAMIPRIL BETA COMP 5/ 25
+Ramipril Capsules 5 and 10 mg
+RAMIPRIL CAPSULES BP  10 mg
+RAMIPRIL CAPSULES BP  5 mg
+Ramipril Capsules BP 10mg
+Ramipril capsules USP 10 mg
+Ramipril capsules USP 15 mg
+Ramipril capsules USP 2.5 mg
+RAMIPRIL CINFA 10 mg
+RAMIPRIL CINFA 2.5 mg
+RAMIPRIL CINFA 5 mg
+RAMIPRIL COMBIX 10 MG COMPRIMIDOS EFG
+RAMIPRIL COMBIX 2.5 MG COMPRIMIDOS EFG
+RAMIPRIL COMBIX 5 MG COMPRIMIDOS EFG
+RAMIPRIL CRISTERS  10 MG, COMPRIMÉ SÉCABLE
+RAMIPRIL CRISTERS  5 MG, COMPRIMÉ SÉCABLE
+RAMIPRIL CRISTERS 1.25 MG, COMPRIMÉ
+RAMIPRIL CRISTERS 2.5 MG, COMPRIMÉ SÉCABLE
+RAMIPRIL DP 10
+RAMIPRIL DP 2.5
+RAMIPRIL DP 5
+RAMIPRIL DP1.25
+Ramipril DURA PLUS 2.5mg/12.5mg Tabletten
+RAMIPRIL DURA PLUS 5mg/25mg Tabletten
+RAMIPRIL GA 1.25
+RAMIPRIL GA 10
+RAMIPRIL GA 2.5
+RAMIPRIL GA 5
+Ramipril Genera 10mg tablets
+Ramipril Genera 2.5mg tablete
+Ramipril Genera 5mg tablete
+RAMIPRIL GENERICHEALTH 1.25
+RAMIPRIL GENERICHEALTH 10
+RAMIPRIL GENERICHEALTH 2.5
+RAMIPRIL GENERICHEALTH 5
+RAMIPRIL GENOPTIM®  10 mg
+RAMIPRIL GENOPTIM®  5 mg
+RAMIPRIL GENOPTIM® 2,5 mg
+Ramipril HCT Winthrop 2.5mg/12.5mg
+Ramipril HCT Winthrop 5mg/25mg
+Ramipril HCT Zentiva 2.5mg/12.5mg Tablets
+Ramipril HCT Zentiva 5mg/12.5mg Tablets
+Ramipril HCT Zentiva 5mg/25mg Tablets
+Ramipril Mylan
+RAMIPRIL MYLAN
+RAMIPRIL ORION 10 mg
+Ramipril Orion 10mg Tablets (For Orion Corporation)
+RAMIPRIL ORION 5 mg
+Ramipril Orion 5mg Tablets(For Orion Corporation)
+Ramipril Pfizer 1.25 mg (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer 10 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL PFIZER 10 mg TABLETTA (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer 10 mg tablety (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer 2.5 mg (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer 5 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL PFIZER 5 mg TABLETTA (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer 5 mg tablety (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer tabletten 1.25 mg (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer tabletten 10 mg (For PFIZER Asia Manufacturing Ltd)
+Ramipril Pfizer tabletten 2.5 mg (For PFIZER Asia Manufacturing Ltd
+Ramipril Pfizer tabletten 5 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL PUREN 10 mg
+RAMIPRIL PUREN 2.5 mg
+RAMIPRIL PUREN 5 mg
+Ramipril Sandoz 1.25mg
+Ramipril Sun 10
+Ramipril Sun 2.5
+Ramipril Sun 5
+Ramipril Tablet IP 10 mg
+Ramipril Tablet IP 2.5 mg
+Ramipril Tablet IP 5 mg
+RAMIPRIL TABLETS 1.25mg
+RAMIPRIL TABLETS 10mg
+Ramipril Tablets 2.5 mg	and 5 mg
+RAMIPRIL TABLETS 2.5mg
+RAMIPRIL TABLETS 5mg
+Ramipril Tablets BP 2.5mg
+RAMIPRIL TABLETS BP-5MG
+Ramipril Tablets IP
+Ramipril Tablets IP 2.5 mg
+Ramipril Tablets IP 5 mg
+RAMIPRIL TABS PFIZER 1.25 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL TABS PFIZER 10 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL TABS PFIZER 2.5 mg (For PFIZER Asia Manufacturing Ltd)
+RAMIPRIL TABS PFIZER 5 mg (For PFIZER Asia Manufacturing Ltd)
+Ramipril Viatris 10 mg
+Ramipril Viatris 2.5 mg
+Ramipril Viatris 20 mg
+Ramipril Viatris 5 mg
+Ramipril Winthrop 1.25mg
+Ramipril Winthrop 10mg
+Ramipril Winthrop 2.5mg
+Ramipril Winthrop 5mg
+Ramipril Zentiva 1.25mg
+Ramipril Zentiva 10mg
+Ramipril Zentiva 2.5mg
+Ramipril Zentiva 5mg
+RAMIPRIL ZYDUS 1.25 MG TABLETS
+RAMIPRIL ZYDUS 10 MG TABLETS
+RAMIPRIL ZYDUS 2.5MG TABLETS
+RAMIPRIL ZYDUS 5MG TABLETS
+RAMIPRIL-HORMOSAN 10MG TABLETTEN
+RAMIPRIL-HORMOSAN 2.5MG TABLETTEN
+RAMIPRIL-HORMOSAN 5MG TABLETTEN
+Ramipril-Hormosan comp 2.5/12.5mg tablets
+Ramipril-Hormosan comp 5/25mg tablets
+RAMIPRIL-PS 10mg
+RAMIREST-2.5
+RAMIREST-5
+RAMIREX
+RAMIREX 10
+RAMIREX 2.5
+RAMIREX 5
+RAMIRIL 10
+RAMIRIL 2.5
+RAMIRIL 5
+RAMISTAR
+Ramistar 1.25
+Ramistar 1.25mg
+Ramistar 10
+Ramistar 10mg
+Ramistar 2.5
+Ramistar 2.5mg
+Ramistar 5
+Ramistar 5mg
+Ramistar A 2.5
+Ramistar H 10
+Ramistar H 2.5
+Ramistar H 5
+RAMISTAR-LUPIN
+RAMIZ* 2.5mg
+RAMIZ* 5mg
+RAMLODIP
+RAMONA EXTRA
+RAMOZET
+RAMPAR 2.5
+RAMPAR 5
+RAMPHL
+RAMRIL- H
+RAMSHAL 10 mg
+RAMSHAL 5 mg
+RAMSHAL H 10 mg / 12.5 mg
+RAMSHAL H 2.5 mg / 12.5 mg
+RAMSHAL H 5 mg / 12.5 mg
+RAMTAB 10 (Ramipril Tablets BP 10mg)
+RAMTAB 2.5 (Ramipril Tablets BP 2.5mg)
+RAMURE 15 mg
+RAMURE 30 mg
+RAMURE 30 mg (For PFIZER Asia Manufacturing Ltd)
+RAMZOLE-40
+Ran - Gard
+RAN - MEMANTINE
+RAN - PANTOPRAZOLE
+RAN - RAMIPRIL
+RAN- DOMPERIDONE
+RAN- DULOXETINE
+RAN- VENLAF AXINE XR
+RAN- VENLAFAXINE XR
+RAN-ATENOLOL
+RAN-ATENOLOL 50 mg
+RAN-CELECOXIB
+RAN-DONEPEZIL 10 mg (Export)
+Ran-Donepezil 10mg
+RAN-DONEPEZIL 5 mg (Export)
+Ran-Donepezil 5mg
+RAN-DULOXETINE
+Ran-Lansoprazole 30
+RAN-LETROZOLE
+RAN-MEMANTINE
+RAN-MONTELUKAST
+RAN-ONDANSETRON
+Ran-Rosuvastatin 10 mg
+Ran-Rosuvastatin 20 mg
+Ran-Rosuvastatin 40 mg
+Ran-Rosuvastatin 5 mg
+RAN-Tadalafil 10 mg
+RAN-Tadalafil 2.5 mg
+RAN-Tadalafil 20 mg
+RAN-Tadalafil 5 mg
+RAN-VENLAfAXINE XR
+RAN-VENLAFAXINE XR
+Ran-Zopiclone 5 mg
+Ran-Zopiclone 7.5 mg
+RANADIN
+RANADIN-300
+RANANASTROZOLE
+Ranben-150 Tablet
+RANBIOTIC
+Ranbro-150
+Ranbro-300
+Ranbro-D
+RANCAD 1000
+RANCAD 500
+RANCAFE INJECTION
+RANCEPINE 200
+RANCEPINE 400
+RANCET
+RANCIF 250 mg
+RANCIF 500 mg
+RANCIF 500mg
+RANCOTRIM FORTE
+Rancyte
+RANDIN - 150
+RANDIN - 300
+RANERPEN
+RanExplo-A
+RanExplo-C
+RANFLOX 200
+RANFLOX 400
+RANFODAR  200 mg
+RANGEELA BRAND PHENYL
+RANGEELA BRAND PHENYLE
+RANGIMET G
+RANGYN CREAM
+RANI
+Ranibeta  150
+RANIBETA 150
+RANIBETA 300
+RANICIN ? 150 mg
+RANICIN ? 300 mg
+RANIDOM
+RANIDOM NF
+RANIDOM O
+RANIDOM RD
+RANIDOM-O
+RANIDOT-150
+Ranigal-150
+RANIGAL-300
+Ranihexal  - 300 mg
+RANIKANT-150
+RANIKANT-300
+RANILIEF 150
+RANIMAC 150
+RANIMAC 300
+RANIMED
+Ranimil 2.36 g
+Ranimil 23.6 g
+Ranimil Plus 2.36 g
+Ranimil Plus 23.6 g
+RANINEXT
+RANINIT
+RANIPINE-AT
+RANISAPPH
+RANISEL 50
+RANISPAS
+RANIT-150
+Ranital FORTE
+RANITECH-300
+Ranitidin Apofri 150 mg
+Ranitidina
+RANITIDINA
+RANITIDINA TABLETAS RECUBIERTAS 150 mg
+RANITIDINA TABLETAS RECUBIERTAS 300 mg
+RANITIDINA-300
+Ranitidine
+RANITIDINE -150 BIOTECH
+Ranitidine & Domperidone Tablets
+Ranitidine 150 mg Film - coated tablets
+Ranitidine 150mg Capsules
+Ranitidine 300 mg Film - coated tablets
+Ranitidine 75 mg Film - coated tablets
+RANITIDINE EURO
+RANITIDINE EURO FORTE
+Ranitidine GH  - 150 mg
+Ranitidine GH 300 mg
+RANITIDINE HCl
+RANITIDINE HCL INJECTION IP
+Ranitidine Hydrochloride & Ondansetron Hydrochloride  Tablets
+Ranitidine Hydrochloride and Domperidone Tablets
+RANITIDINE HYDROCHLORIDE AND DOMPERIDONE TABLETS
+RANITIDINE HYDROCHLORIDE ORAL SOLUTION
+Ranitidine Hydrochloride Tablets IP 150 mg
+Ranitidine Injection
+Ranitidine Injection BP
+Ranitidine Injection BP 25mg/ml
+Ranitidine Injection IP 25mg/ml
+Ranitidine Injection USP 25mg/ml
+Ranitidine Oral Solution IP
+Ranitidine Oral suspension
+RANITIDINE TABLET 150 MG
+RANITIDINE TABLET 300 MG
+Ranitidine Tablet IP
+RANITIDINE TABLETS BP 300 MG
+RANITIDINE TABLETS BP-150MG
+RANITIDINE TABLETS BP-300MG
+Ranitidine Tablets IP 150 mg
+Ranitidine Tablets IP/BP/USP 150 mg and Ranitidine Tab USP  300 mg
+RANITIDINE TABLETS USP 150 MG
+RANITIDINE TABLETS USP 150MG
+RANITIDINE TABLETS USP 300MG
+RANITIDINE- AGIO
+RANITIDINE- AGIO TABLETS 150 MG
+RANITIDINE-150
+RANITIDINE-150 BIOTECH
+RANITIDINE-300 BIOTECH
+RANITIN - 150
+RANITIN - 300
+RANITIN -150
+RANIUM
+RANIVIC -150
+RANIVIC -300
+RANIVITA
+RANIVITA-H
+RANIVITE
+RANIX 150 TABLETS
+RANIX 300 TABLETS
+Ranizee
+RANLOZAR 50 MG
+RANLUPI
+RANNEM 15
+RANNEM 7.5
+RANOCARD 1000
+RANOCARD 500
+RANOCARDUM  1000
+RANOCARDUM 500
+RANOCARDUM 750
+Ranolazine
+Ranolazine (ER) 500Mg Tablets
+Ranolazine ER Tab  500 / 1000 mg
+Ranolazine IHS (In House)
+Ranolazine Inhouse
+RANOPHAGE MR 1000 mg
+RANOPHAGE OD 1000 mg
+RANOPHAGE OD 500 mg
+RANOPHAGE OD 850 mg
+RANOPILL 500
+RANOZ 1000
+RANOZ 500
+RANOZ 750
+Ranozex
+RANOZIN ER
+RANPROCIN - F
+RanQcelac
+RANTAB-15-
+RANTAB-150
+RANTAB-300
+RANTAC GEL
+RANTAC INJECTION
+RANTAC MPS LA SUSPENSION
+RANTAC MPS SUSPENSION
+RANTAC SYRUP
+RANTAC-150
+RANTAC-300
+RANTAC-75
+RANTAC-D
+RANTAC-D PLUS
+RANTAC-D PLUS 20
+RANTAC-JB INJECTION
+RANTAC-JB-150
+RANTAC-OD-150
+RANTAC-OD-300
+RANTAC-S  SUSPENSION
+RANTAL INJECTION.
+RantIN 150 mg
+RANTIN 150 mg
+RANTIZ
+Rantopir Tablets 200 mg
+RANVIR 200
+RANVIR 400
+RANVIR 800
+Ranvitol
+RANVOL
+Ranworm
+RANX 1000
+RANX 500
+Ranydol
+RANZAC 75 TABLETS
+RAOLIN 100/25 mg TABLETS
+RAOLIN 200/50 mg TABLETS
+RAPACT 2.5
+RAPACT 5
+RAPCO-D
+RAPCO-DSR
+Rapeed 20
+Rapeed 20 Gastro Resistant Tablets
+Rapeed 20 Gastro-Resistant Tablets 20mg
+Rapeed 20 mg
+RAPH  PERFECT ACTION WHITE CREAM
+RAPH PERFECT CLINIC CREAM
+RAPH SKINALL GOLD CREAM
+RAPHOMAR BOLUSES
+RAPHOMAR POWDER
+RAPI RELIEF 100
+RAPI RELIEF 12.5
+RAPI RELIEF 50
+RAPICLAV
+RAPID ACTION CAPSULES
+RAPID ACTION GEL
+RAPID ACTION TABLETS
+RAPID CLAIR
+Rapid flam
+RAPID SUBCOAT
+RAPIDAL 600
+RAPIDAL PLUS, BRUZO KID, DOLILIX, DOLMINOL-P
+RAPIDEX Dry Cough Syrup
+RAPIDEX Suspension
+RAPIDFLAM
+Rapidflox - 750
+RAPIDFLOX Tablets 250 mg
+RAPIDFLOX Tablets 500 mg
+RAPIDOL
+Rapidol Extra
+Rapidon
+Rapidon 0.2 % Eye Drops
+Rapidon Eye Drop
+rapidon Eye Drops
+Rapidon Eye Drops
+RAPIDOPHEN 200MG
+Rapilif 4
+Rapilif 8
+Rapilif 8 Capsule
+Rapither  AB
+Rapither AB
+Rapitus
+RAPITUS
+Rapitus Plus
+RAPIWEB 1/2/3/4
+RAPKOVITE DROPS (Export)
+RAPLO
+RAPLO - D
+Raril -5 Tablets
+Raril-2.5 Tablets
+Rasagilin fairmed Healthcare 1 mg Tabletten
+RASAGILIN ZYDUS 1 MG, TABLETTEN
+RASAGILINA COMBIX 1mg COMPRIMIDOS EFG
+Rasagiline macleods tablets 1mg
+Rasagiline Mesylate
+Rasagiline Sandoz 1 mg
+RASAGILINE ZYDUS 1mg, COMPRIME
+Rasalect 0.5
+Rasalect 1
+Rasamac 0.5
+Rasamac 1.0 mg
+RASEC
+RASEQ
+Raserlid GOTAS
+Raservas-F
+RASERVAS-S
+Rasgil  10
+Rasgil  5
+RASGIL 1.25
+RASGIL 10
+Rasgil 2.5
+RASGIL 2.5
+RASGIL 5
+RASGIL HTZ 10/12.5
+RASGIL HTZ 10/25
+RASGIL HTZ 5/12.5
+RASGIL HTZ 5/25
+Rasilec
+RASIPAR
+RASMITAN
+RASOL 100 mg
+RASOL 25 mg
+RASOL 50 mg
+Rasoltan 100 mg
+Rasoltan 50 mg
+RASTOP
+Rastor 10
+Rastor 20
+Rastor 40
+Rastor 5
+Rasva
+RATIDINE
+RATIDINE 150/300
+RATINE
+ratio- RIVASTIGMINE
+Ratio- VENLAFAXINE XR
+ratio-MEMANTINE 10mg
+ratio-RIVASTIGMINE
+Ratio-VENLAFAXINE XR
+Rational 10
+Rational 5
+RATNAPAN
+RAVE TABLETS (EXPORT)
+Ravier-20
+Ravier-D
+RAXIDE INJECTION
+RAXYBAY
+RAYBEND
+Rayblok Sunscreen Lotion
+RAYDRON
+RAYGABA
+RAYLEVOF
+RAYLOC TABLETS 150MG
+RAYLOC TABLETS 300MG
+RAYPURE 100
+RAYPURE 300
+RAYSARO 50mg
+RAYSIGLIP
+RAYSIGLIP-MET
+RAYSPAS
+Razaleg
+Razapina 15 mg
+Razapina 30 mg
+Razapina 45 mg
+Razapina ODT 15 mg
+Razapina ODT 30 mg
+Razapina ODT 45 mg
+Razatec
+Razel - 10
+Razel - 20
+Razel - 40
+Razel - 5
+Razel 10
+RAZEL 10 mg
+Razel 20
+RAZEL 20 mg
+RAZEL 40 mg
+Razel 5
+RAZEL 5 mg
+RAZEL GOLD 10
+RAZEL GOLD 20
+RAZEL-F 10
+RAZEL-F 5
+RAZEL-F 5 FORTE
+RAZEP
+Razikline
+RAZIMIDE ? 500, MECZIMIDE
+RAZINE
+RAZINE ER 1000
+RAZINE ER 500
+RAZO -20
+Razo 10
+RAZO 10
+RAZO 10 mg
+Razo 20
+RAZO 20
+RAZO 20 mg
+RAZO D
+RAZO EASY 3G SACHET
+RAZO INSTA
+RAZO-10
+RAZOBIN 4
+RAZOCAPS-DSR
+RAZOCAPS-L
+RAZOCON 2000
+RAZOL ? 20
+RAZONA 500
+RAZOTRAN 500
+RAZYTAM
+RB-CARE
+RB-CARE-DSR
+RBBOZ
+rbésartan / Hydrochlorothiazide Viatris 150mg/12.5mg / Irbesartan and Hydrochlorothiazide Tablets 150mg/12.5mg
+RC Forte Injection (Veterinary) 4 g
+RC FORTE INJECTION (Veterinary) 4 g
+RCEF-S
+Rcifax
+Rcifax 400
+Rcifax DT
+RCIPIME
+Rcort (Hydrocortisone Sodium Succinate for Injection BP 100mg)
+RDA PREG
+RE-LUB EYE DROPS
+REACTIN
+READROX
+READY EXTRA SPRAY
+REAL APPETITE
+REALITY EXTRA SPRAY
+REALLY EXTRA
+REALLY EXTRA GEL
+REALLY EXTRA TABLET
+REALLY EXTRA Tablets
+REALLY RELIEF GEL
+REALONG FLASH
+REALS ACNE CREAM
+REALS FUSIDIC ACID Cream
+REALS KETOROLAC Injection (For exporrt )
+REALS NAPPY RASH
+REALVIT TABLETS
+REALZOLE
+REBACIP-10
+REBACIP-20
+REBACTUM
+Rebagen
+REBAGIT 100 MG
+REBAMIPIDE
+REBAMIPIDE - IH/IP
+REBAMIPIDE - MACLEODS
+Rebamipide Tablets 100 mg
+REBAT PLUS CREAM
+REBELAR
+Rebeprazole
+REBEPRAZOLE & DOMPERIDONE TABLETS
+REBEPRAZOLE SODIUM TABLETS IP
+Rebless 10
+Rebless 15
+Rebless 2.5
+Rebless 20
+REBLESS-10
+REBLESS-15
+REBLESS-2.5
+REBLESS-20
+REBOK
+REBOK ARTEMETHER INJECTION
+REBOK RELIEF GEL
+REBOKDREX
+REBOKLAV 228.5
+REBOKLAV 625
+REBOKZOL
+REBOZOL
+REBRAZOLK
+REBUFEN 400
+REBUIL- D DROPS
+REBUIL-D
+RECALZIM ODS 10
+RECALZIM ODS 5
+RECARB 25
+RECARB 50
+RECARTIX PLUS
+RECEDOL PLUS
+Recefxone
+Receptan
+RECHARGE SYRUP
+RECHARJE  FORTE
+RECHARJE 100
+RECHARJE- 10
+Reciper 20
+Reciper 40
+RECIPRO - 250
+RECIPRO ? 500
+RECIPRO ? 750
+RECIPRO 250
+RECIPRO 500
+RECIPRO 750
+Recita 10
+Recita 20
+RECITA 20 mg
+Recita 5
+Recita Forte
+Recita LD Tablets /  Recita C 5/0.25
+Recita Lite Tablets / Recita C 10/0.25
+Recitam 10
+Recitam 20
+Recitam 5
+Recitam Forte
+Reclide
+RECLIDE 40
+RECLIDE MR 30
+RECLIDE MR 60
+RECLIDE XR 120
+RECLIDE XR 60
+RECLIDE XR 90
+RECLIMET
+RECLIMET OD 30
+RECLIMET OD 60
+RECLIMET XR
+RECLIMET XR FORTE
+RECLO EXTRA
+RECLOFENAC EXTRA
+RECLOVAC 60
+RECLOVAC 90
+Recol 10
+Recol 20
+RECOLIF AF DROPS
+RECOLIF DROPS
+RECOLIF SUSPENSION
+RECOLIF-AF SYRUP
+RECONERVE
+RECOPEP-T 4.5
+RECOTAX - 1GM
+RECOTAX - 1GM (Combipack)
+RECOTRIM (Cotrimoxazole  tablets BP 480 mg)
+RECOXA 15 mg
+RECOXA 7.5 mg
+RECOZONE - 1000
+RECOZONE - 1000 (Combipack)
+RECTICIN-100
+RECTICIN-50
+RECTIFED
+RECTOL 250
+RECTOL-125
+RECTOL-170
+RECTOL-250
+RECTOL-80
+RECTOSKY OINTMENT
+Reculon
+RED IRON TABLETS
+RED IRON TONIC (FOR PROPHYLACTIC USE)
+Redabi
+REDABI
+Redcef 200
+Redcef DT 100
+REDCEF-S
+REDCLAV 625
+Redcyteplus
+REDCYTEPLUS
+REDDIEX
+Reddistatin 10
+Reddistatin 40
+REDDISTATIN 40
+Reddistatin 5
+REDDPLOXIL
+Reddy Abiraterone
+REDDY ABIRATERONE
+Reddy Atorvastatin
+Reddy Cinacalcet 30mg
+Reddy Cinacalcet 60mg
+Reddy Cinacalcet 90mg
+Reddy Nilotinib 150 mg
+Reddy Nilotinib 150mg
+Reddy Nilotinib 200 mg
+Reddy Nilotinib 200mg
+Reddy Nilotinib 50 mg
+Reddy Nilotinib 50mg
+Reddy Pazopanib 200mg
+Reddy- Eltrombopag
+Reddy- Empagliflozin tablets 10mg
+Reddy- Empagliflozin tablets 25mg
+Reddy- Lenvatinib 10 mg
+Reddy- Lenvatinib 4mg
+Reddy-Abiraterone
+Reddy-Azacitidine
+Reddy-Colesevelam
+REDDY-Duloxetine
+Reddy-Eltrombopag
+Reddy-Enzalutamide 40 mg
+Reddy-Lenalidomide
+Reddy-Linagliptin 5mg
+Reddy-Nintedanib 100 mg
+Reddy-Nintedanib 150 mg
+Reddy-Palbociclib Tablets 100 mg
+Reddy-Palbociclib Tablets 125 mg
+Reddy-Palbociclib Tablets 75 mg
+Reddy-Pomalidomide 1mg
+Reddy-Pomalidomide 2mg
+Reddy-Pomalidomide 3mg
+Reddy-Pomalidomide 4mg
+Reddy-Rivaroxaban 10mg
+Reddy-Rivaroxaban 15mg
+Reddy-Rivaroxaban 2.5 mg
+Reddy-Rivaroxaban 20mg
+Reddy-Sacubitril and Valsartan Tablets 24mg/26mgSacubitril and Valsartan Tablets 24mg/26mg
+Reddy-Sacubitril and Valsartan Tablets 49mg/51mg
+Reddy-Sacubitril and Valsartan Tablets 97mg/103mg
+Reddy-Sitagliptin
+Reddy-Sitagliptin and Metformin Hydrochloride
+Reddy-Valsartan
+REDDYVIT
+REDEGRA FLASH 100
+REDEGRA FLASH 50
+Rederox
+REDEX PLUS
+REDFLAM
+REDFLAM JUNIOR
+REDFLAM SUSPENSION
+REDIBOS
+Redicor 10
+Redicor 40
+REDIDOR
+REDIFARG 10
+REDIFARG 5
+REDIHOPE 10
+REDIHOPE 18
+REDIHOPE 25
+REDIHOPE 40
+REDIHOPE 60
+Redilanz 10
+REDILANZ 10
+Redilanz 2.5
+REDILANZ 2.5
+Redilanz 5
+REDILEV 250
+REDILEV 500
+REDILEV 750
+REDINATIM
+Redinesp 0.5
+Redinesp 1
+Redinesp 5
+REDIOMEZ
+Redistatin 10
+Redistatin 20
+Redistatin 40
+Redistatin 5
+Redistra
+REDISTRA
+REDITABIN 50
+REDITHROMB
+REDITN
+REDITN M
+Redivec
+REDIVEC
+REDLIGAB
+Redlip A
+Redlip Nano
+REDLIP NANO
+REDLYNA
+REDMENTIN 625
+REDMENTIN DS
+REDMERA
+REDOFLUX
+REDON
+REDON SYRUP
+REDOON
+REDORANGE
+REDOUT EYE DROPS
+REDPANIB 200
+REDPANIB 400
+Redsun Jelly - Orange
+REDTIBIN
+REDTIBIN 50
+REDTRIL -100 CAPSULES
+REDTRIL-10 TABLETS
+REDUCID 150
+REDUCID 300
+REDUCTROL
+REDUFAT-120
+Redyscar 100
+REDYSCAR 25
+REDYSCAR 50
+Redyscar H
+REDYSCAR H
+Redyszop 2mg
+Redyszop 3mg
+Redyx
+REDYX
+Redyx-L
+REEMORAL
+Reeshape Capsules
+Reeshape Tablets
+REFBURN SPRAY (BURN RELIEF SPRAY)
+Refer Trade Name Given by Manufacturer
+REFERITE
+REFIX 550
+REFLUX RELIEF
+REFLUXEND 20 MG (Gastro resistant tablets)
+REFLUXEND 40 MG ( Gastro resistant tablets)
+REFLUXID MAX
+REFOLA
+REFOLA 4000
+REFOLA S
+REFOLA S FORTE (FLUKE AND WORM DRENCH)
+Refoxic, Refox
+Regabin 150
+Regabin 25
+Regabin 50
+Regabin 75
+REGAIN
+Regaine 2%
+Regaine® 5 %
+REGAMOL 500
+REGAMOL 650
+REGEN TABLETS
+Regisha 0.150mg/0.02mg Tablety
+Regisha 0.150mg/0.03mg Tablety
+REGLAP-75
+Rego
+REGO
+Regonat
+REGONAT
+REGRACE FORTE
+REGRACE LS
+REGRACE PLUS
+REGRES 1
+REGRES 2
+REGRES 4
+REGUCOLINE-1000 CR
+REGUCOLLINE-500
+REGULIX
+REGULIX 40
+REGULIX 80
+REGUNAC
+Regurg Tablet
+REHADOX
+REHEPTIN
+REINFORCIN 1000
+REINFORCIN 228
+REINFORCIN 375
+REINFORCIN 625, REXAM 625 & COMOXBET 625
+REJUMP
+REJUNEX OD
+REJUNEX PLUS NF
+Rejunuron OD
+Rekfa Capsules
+REKLIN
+Rekool 10
+Rekool 20
+Rekool 40
+Rekool 40L
+Rekool D
+Rekool L
+REKOX-150
+Relacurium
+RELAFLEX
+RELASTROL 10
+RELASTROL 20
+RELAX-5
+RELAX-O-FENAC
+RELAXDOL TABLETS
+RELAXIUM-AB
+RELAXOL
+RELAXOL (lbuprofen and Methocarbamol Tablets)
+RELAXOLAN
+RELAXOVIT
+RELAXUS TABLETS
+RELAXYL DA THERMOGEL
+Relaxyl DA Thermogel ( Domestic )
+RELAXYL GEL
+Relaxyl Gel ( Domestic )
+RELAXYL OINTMENT
+Relaxyl Ointment ( Domestic )
+Relcer  Tablets
+Relcer Chewable Tablets
+Relcer Gel
+Relcer Suspension
+Relcer Tablets
+RELEEF EXTRA
+Relefe
+RELEVE
+Relexib 100
+Relexib 200
+RELEZED
+RELGIN 0.5
+RELGIN 1
+Reliable Chest & Lungs
+RELICITABINE 150
+RELICITABINE 500
+ReliDomide 10
+ReliDomide 15
+ReliDomide 2.5
+ReliDomide 20
+ReliDomide 25
+ReliDomide 5
+ReliDomide 7.5
+RELIEF PLUS
+Relievex Ointment
+RELIPOL -10 mg
+RELIPOL- 5.0 mg
+RELIPOL-2.5 MG
+Relipsray Nitron- Pain Relief Spray
+RELIQUA
+Relispray
+Relispray Nitron
+ReliTrexed 100
+ReliTrexed 500
+Reliwash Saline  Eye wash pods
+RELIXIT
+RELLXTRA
+RELLY EXTRA
+Relly Extra Tablet
+Relosorb XL 60mg Tablets
+RELOTIC
+RELOXA
+RELUB DS GEL
+RELUB LC EYE DROPS
+RELVIR -400
+RELZIN
+Rematral AM 40/5
+Rematral AM 80/10
+Rematral AM 80/5
+Rematral Duo 80/10
+Rematral Duo 80/5
+REMDAC
+REMDIFIC
+Remebrox
+Remedia
+REMEDITEM TABLETS
+REMEDITEM-QS TABLETS
+Remedol
+REMICAINE 2 % AMPOULE.
+REMICAINE 2 % INJECTION.
+REMICAINE JELLY
+REMICARD INJECTION
+REMIDOL TABLETS
+Remitel
+REMIXIL  - 15 mg
+REMIXIL  - 30 mg
+REMIXIL -  15 mg
+REMIXIL 15 mg
+REMIXIL 30 mg
+Remo 100
+REMO-50
+REMOFEN
+REMOFEN 400
+Remsil - 35
+RENACETYL
+RENACETYL-T
+RENAPAT
+RENATE
+RENFORT INJECTION
+RENFORT-150
+Renibit,Minovelt,Elores
+RENICARD ? H
+RENICARD * - 50
+RENICARD* - 25
+RENIF
+Renite-5 XL
+Renite-XL
+RENIVA OS
+RENIVA T 400
+RENIX / FUROSEMIDE TABLETS BP 40 MG
+RENODAPT S 360
+RENOKET
+RENOLEN EYE DROPS
+RENOPRESS XL-5
+RENOPRIL AM
+renoz-2.5
+RENOZEV 400
+RENOZEV 800
+RENOZEV 800mg  (For Export )
+ReNQ CAPSULES
+RENSRYL EXPECTORANT
+Renvorab 20
+REOCET
+REOCIN
+REOPAN
+ReOvulate Tablets
+Repace 100
+Repace 25
+Repace 50
+Repace A
+Repace AF
+Repace H
+REPACT 10
+Repaglinid Aurobindo 0.5 mg Tabletten (For Aurobindo Pharma GmbH)
+Repaglinid Aurobindo 1 mg Tabletten (For Aurobindo Pharma GmbH)
+Repaglinid Aurobindo 2 mg Tabletten (For Aurobindo Pharma GmbH)
+Repaglinida Aurobindo 0.5 mg comprimidos EFG (For Laboratorios Aurobindo, S.L)
+Repaglinida Aurobindo 1 mg comprimidos EFG (For Laboratorios Aurobindo, S.L)
+Repaglinida Aurobindo 2 mg comprimidos EFG (For Laboratorios Aurobindo, S.L)
+Repaglinide 0.5mg Tablets
+Repaglinide 1mg and Metformin Hydrochloride 500mg Tablets
+Repaglinide 1mg Tablets
+Repaglinide 2mg and Metformin Hydrochloride 500mg Tablets
+Repaglinide 2mg Tablets
+Repaglinide Aurobindo 1 mg compresse 90 compresse (For Aurobindo Pharma (Italia) Srl)
+Repaglinide Aurobindo 2 mg compresse 90 compresse (For Aurobindo Pharma (Italia) Srl)
+REPAGLINIDE Ph.Eur.
+Repaglinide Tablets USP 0.5 and 1 and 2 mg
+REPAGLINIDE USP
+REPAINZ 100
+REPAKEY 0.5
+REPAKEY 1
+REPAKEY 2
+REPAlAR   2
+REPALAR -0.5
+REPALAR-1
+Repalol
+Repalol H
+REPALYTE
+REPAR 500
+REPAR DT 100
+REPAR DT 250
+REPARE-200
+REPID ACXAN SPRAY
+REPIVATE CREAM
+REPLAC 20
+REPLAC 40
+REPTIC-LS
+REPTILASE
+RERED
+RERED SYRUP
+Res Q sy& others
+RESBUDE
+RESCLODIN
+RESCOF
+Rescof Plus
+RESEARCH RELIEF TABLETS
+RESEFIME
+Resense OD
+Reserpine Tablets USP 0.25 mg
+RESET
+RESETRON
+RESIAM 0.5 mg (For PFIZER Asia Manufacturing Ltd)
+RESIAM 1 mg  (For PFIZER Asia Manufacturing Ltd)
+RESIAM 2 mg (For PFIZER Asia Manufacturing Ltd)
+RESIAM 3 mg (For PFIZER Asia Manufacturing Ltd)
+RESIAM 4 mg  (For PFIZER Asia Manufacturing Ltd)
+RESIAM 6 mg (For PFIZER Asia Manufacturing Ltd)
+RESICALM 0.5
+RESICALM 1
+RESICALM 2
+RESICALM 3
+RESICALM 4
+RESICALM 6
+RESILO 25
+RESILO 50
+Resilo H
+RESIPRYL 4
+RESIQUINE
+RESLOR EUROLAB
+RESMONT-10
+RESMONT-5
+RESMONT-L
+Resochin (P2P)
+Resochin DS
+RESOLVEN
+ReSoMal
+RESOMAL
+RESOTIC-2
+RESOTIC-3
+RESOTIC-4
+RESOVIT CAPSULES
+RESPANOL 150
+RESPANOL 50
+RESPICURE
+Respicure AT
+RESPIDON -2
+RESPIDON -3
+Respidon 4
+RESPIDON-1
+RESPIDON-2
+RESPIDON-3
+RESPIDON-4
+RESPIFLEM
+RESPIFRESH D SYRUP
+RESPIFRESH LS SYRUP
+RESPIFRESH TR SYRUP
+Respihaler Inhaler
+Respilax Capsules
+RESPILIN EXPECTORANT
+RESPILOX 750 (EXPORT)
+RESPIQUIN-750
+RESPIRA
+RESPIRA - T
+RESPIRA FORTE
+RESPIRA Tablets
+RESPIRA-A
+RESPIRA-D Liquid
+RESPIRA-DM Liquid
+RESPIRAAZ
+Respiral
+Respiral BM
+RESPIREX
+RESPIREX-D Liquid
+RESPIRIL
+RESPIRYL 2
+RESPIRYL 4
+RESPITON
+Respivit Suspension
+Respixl Tablets
+RESPIZIM 1
+RESPIZIM 2
+RESPOFOL
+RESPOLAC
+RESPOND SY.
+Resprox-150
+Respulex
+RESROL
+RESTACOLD
+RESTANE
+RESTAT 10
+RESTAT 20
+RESTATOR 20 (Atorvasta  tin Tablets 20mg)
+RESTATOR 40 (Atorvastatin Tablets 40mg)
+Resteclin 250
+Resteclin 500
+Restigerd O 40
+RESTIN COUGH LINCTUS (SUGAR FREE)
+Restobro
+Restora Capsules
+RESTORD3 3,200 IU CAPSULES
+RESTORD3 40,000 IU CAPSULES
+RESTOREM-10
+RESTOREM-5
+RESTORS
+Restrict-L
+Restrict-L Solution
+RESTRIVA
+RESTRIVA INJECTION
+Restvel
+Restyl 0.25 mg
+RESTYL 0.25 mg
+Restyl 0.5 mg
+RESTYL 0.5 mg
+Restyl 1 mg
+RESTYL 1 mg
+Restyl SR 0.5 mg
+Restyl SR 1 mg
+Restyl SR 1.5 mg
+RESURE TABLETS 0.25MG
+RESURE TABLETS 0.5mg
+RESURE TABLETS 1MG
+RESURE TABLETS 2MG
+RESURE TABLETS 5MG
+RESYMTIA 1.5MG
+RESYMTIA 3MG
+RESYMTIA 4.5MG
+RESYMTIA 6MG
+RETACLAV-R CO-AMOXICLAV 156.25MG PER 5ML POWDER FOR ORAL SUSPENSION
+RETACLAV-R CO-AMOXICLAV 1g film-coated tablets
+RETACLAV-R CO-AMOXICLAV 312.5MG PER 5ML POWDER FOR ORAL SUSPENSION
+RETACLAV-R CO-AMOXICLAV 457MG PER 5ML POWDER FOR ORAL SUSPENSION
+RETACLAV-R CO-AMOXICLAV 625MG film-coated tablets
+Retaine PM Eye Ointment
+Retapres
+RETARDPEN
+Retino - A 0.025%
+Retino - A 0.05%
+Retino A Micro 0.04
+Retino A Micro 0.1%
+RETINOL - 0.025%
+RETINOL 10 S
+Retinol 10S
+Retinol 15 D
+RETINOL 15 D
+Retinol 50 WM
+RETINOL 50 WM
+RETINOL 50D
+Retinol AC Gel
+RETINOL-FORTE 0.05%
+Retiso - 10
+Retiso - 20
+RETO
+RETO  0.025% (For  export )
+Retobalin
+RETOCAR 10 mg
+RETOCAR 2.5 mg
+RETOCAR 5 mg
+Retoz Neo 120
+Retoz Neo 60
+Retoz Neo 90
+REULY
+REVALGIN
+REVALGIN INJECTION
+REVALGIN TABLETS
+REVARDO 10
+REVARDO 15
+REVARDO 20
+Revas 25
+Revas 50
+Revas AM 2.5
+Revas AM 5
+Revas AT
+Revas H
+Revelol - 50 H
+Revelol - 50H
+Revelol 25 H / Vinicor  25 H
+Revelol 50 H /  Vinicor  50 H
+Revelol AM 25/2.5 & / Vinicor AM 25/2.5
+Revelol AM 25/5 / Vinicor AM 25/5 & Amlong MT 25
+Revelol AM 50/5 & Amlong MT 50 / Vinicor AM 50/5
+Revelol CH 25 / 6.25
+Revelol CH 50 / 6.25
+Revelol LP 25
+Revelol LP 50
+Revelol SA 25 / Vinicor SA 25
+Revelol SA 50 / Vinicor SA 50
+Revelol XL
+Revelol XL 100
+Revelol XL 100 / Vinicor XL 100
+Revelol XL 200  / Vinicor XL 200
+Revelol XL 200 / Vinicor XL 200
+Revelol XL 25
+Revelol XL 25 / Vinicor XL 25
+Revelol XL 50
+Revelol XL 50 / Vinicor XL 50
+Revelol XL12.5 / Vinicor XL 12.5
+Revelol XL25/Vinicor XL25
+Revelol XL50/Vinicor XL50
+REVERSEE
+Revidox
+REVIDOX
+Revir
+Revit Syrup
+Revit Tablet
+REVITAL CALCIUM D3  CHEWABLE TABLETS (Chocolate Flavour)
+REVITAL CALCIUM D3  CHEWABLE TABLETS (Peach Flavour)
+REVITAL CALCIUM D3  CHEWABLE TABLETS (Peppermint Flavour)
+REVITAL CALCIUM D3 CHEWABLE TABLETS
+REVITAL IRON CHEWABLE  TABLETS
+Revital Multivit Tablets
+REVITALIFE DRIP
+REVITAN CALCIUM D3  CHEWABLE TABLETS (Chocolate Flavour)
+REVITAN CALCIUM D3  CHEWABLE TABLETS (Mango Flavour)
+REVITAN CALCIUM D3  CHEWABLE TABLETS (Orange Flavour)
+REVITAN CALCIUM D3  CHEWABLE TABLETS (Peach Flavour)
+REVITAN CALCIUM D3  CHEWABLE TABLETS (Peppermint Flavour)
+REVITAN IRON CHEWABLE  TABLETS
+Revize Cream
+Revize MS 0.04 percent
+Revlamer 400
+Revlamer 800
+REVOCAL
+Revocon
+REVOFLOX-OZ
+REVOKE -1.5
+REVOKE -72
+Revole
+Revostat - 10
+Revostat - 20
+REVOSTAT -5 mg
+REVOTAZ 1.125 G INJECTION
+REVOTAZ 2.25 G INJECTION
+REVOTAZ 4.5 G INJECTION
+REVOTAZ TRIO 4.5 G INJECTION
+Rexall Feminine Anti-itch Cream
+REXCOF
+REXCOF DX NF
+REXIDIN ? M GEL
+Rexipra Forte
+REXIPRA LS
+REXIPRA PLUS
+Rexipra-10
+REXIPRA-10
+Rexipra-20
+Rexipra-5
+Rexium 40mg
+REXLAR 250
+REXLAR GEL 1 % w/w
+REXOBACT 1.0
+REXOCARE
+REXOGESIC
+REXOPROST
+REXTRO
+Rextro 200
+Rextro 50
+REXWEL
+REYAL EXTRA
+REYDIN
+REZ-Q
+REZAFIL
+REZAFIL WFI
+REZART-E INJECTION
+REZATRIN TABLETS
+Rezidime 2000 mg
+REZIDIME 2000 MG
+REZILON
+REZILON PLUS
+REZILON- CHG
+REZILON- IPA
+REZILON-EA
+REZILON-PLUS
+REZUM 100
+REZUM 25
+REZUM 50
+REZYME
+RF-SOFT-1
+RF-SOFT-2
+RFOXIDE
+RH COM
+RH Kid
+RH KID
+RH Kid Plus
+RH PAED
+RH-COM
+RHE FD
+RHE FD  150
+RHEIMER?S RELIEF PAIN TABLETS
+RHEIMERS RELIEF PAIN TABLETS
+Rheufen Tablet
+Rheugesic Dispersible Tablets
+RHEUGESIC DISPERSIBLE TABLETS
+Rheugesic Gel
+RHEUMATECH GEL
+RHEUMATIC CREAM
+RHEUMOFEN -200 TABLETS
+RHEUMOFEN -P  TABLET
+RHEUMOFEN-400 TABLETS
+RHEUMOFEN-600 TABLETS
+RHEUMOFEN-P  KID TABLETS
+RHEUXAN
+Rhineact
+RHINIL TABLETS (For Export)
+RHINO
+RHINO-A
+RHINOLAST NASAL SPRAY
+RHINUCET TABLETS
+RHUM COLD NASAL DROP
+RHUM COLD TABLETS
+Rhuma-Rub
+RHUMADOL SYRUP
+RHUMALEX
+RHUMASTOP
+RHUMIS SYRUP
+RHYZOFER SYRUP (Iron, Amino Acids & Vitamins)
+RHZ Kid
+RHZ KID
+RHZ PAED
+RI ? STOP 30
+RI ? STOP 35
+RI ? STOP 5
+Riatem (Export)
+RIAXFIN 1 g
+Ribacip 200
+RIBACIP-200
+Ribavirin capsules 200 mg
+RIBAVIRIN CAPSULES 200 MG ?ZYDUS?
+Ribavirin Capsules USP
+Ribavirina Aurobindo 200 mg capsula (For Aurobindo Pharma-Portugal)
+Ribavirina Aurobindo 200 mg capsule (For Aurobindo Pharma (Italia) Srl)
+RIBAZIM 200
+RIBOFLAV SYRUP
+RIBOFLAVIN - 5 PHOSPHATE SODIUM USP DOMESTIC
+RIBOFLAVIN - 5 PHOSPHATE SODIUM USP EXPORT
+RIBOFLAVIN SODIUM PHOSPHATE BP DOMESTIC
+RIBOFLAVIN SODIUM PHOSPHATE BP EXOIRT
+RIBOFLAVIN SODIUM PHOSPHATE EP DOMESTIC
+RIBOFLAVIN SODIUM PHOSPHATE EP EXPORT
+RIBOFLAVIN SODIUM PHOSPHATE IP DOMESTIC
+RIBOFLAVIN SODIUM PHOSPHATE JP DOMESTIC
+RIBOFLAVIN SODIUM PHOSPHATE JP EXPORT
+Riboflavin Tablet
+Riboflavin Tablets
+Riboflavin Tablets BP 5 mg  (For Export)
+Riboflavin, Folic Acid, Niacinamide & Lactic Acid Bacillus Tablets
+RIBOFLAVIN,FOLIC ACID,NIACINAMIDE,LACTIC ACID BACILLUS
+RIBOREA
+RIBOTEX
+RIBOTREX 500 mg.
+RICAM
+RICAM-10
+RICH APPETITE
+RICH RLAVEX
+RICHDOL INJECTION
+RICHDOL TABLETS
+RICHFER PLUS
+RICHFER PLUS SUSPENSION (EXPORT)
+RICHIRON SYRUP
+RICHPHENICOL EAR DROPS
+RICHPHENICOL EYE  DROPS
+RICHPHENICOL EYE DROPS
+Ricifur 250
+Ricifur 500
+Ricit
+RICLOFEN
+RICONIA FORTE
+Riconia Plus Tablets
+Riconia Tablets
+RICONRED
+Riconred 50
+Ricons
+RICOVIR
+RICOVIR - EM
+RICOVIR - L
+RICOVIR -EM 200 mg/300 mg
+RICOVIR ??LN
+RICOVIR (Marketed by: MPPL (Mylan Pharmaceuticals PVT. LTD.)
+RICOVIR- EM (Emtricitabine and Tenofovir Disoproxil Fumarate Tablets 200 mg/300 mg)
+RICOVIR-EM
+RICOVIR-EM - Emtricitabine and Tenofovir Disoproxil Fumarate Tablets 200mg/300mg
+RICOVIR-L
+RICOVIR-L (Tenofovir Disoproxil Fumarate and Lamivudine Tablets 300mg+300mg)
+RICOVIR-LN
+RICOX 120
+RICOX 60
+RICOX 90
+RICOZIB - 120
+RICOZIB - 90
+RICOZIB -60
+Rid AR KID
+RID-2
+RIDACID GEL SUSPENSION
+RIDAPIN 10
+RIDAPIN 5
+RIDBACT CREAM
+RIDDOF
+RIDEMA INJECTION
+RIDHAY EYE/EAR DROPS
+RIDITCH CREAM
+RIDKLINE
+RIDMAL
+RIDMAL 120/960
+RIDMAL 20/160 DT
+RIDMAL 30
+RIDMAL 30/225
+RIDMAL 40/320
+RIDMAL 40/320 DT
+RIDMAL 40/320 SUSPENSION
+RIDMAL 60/480
+RIDMAL 80/640
+RIDMAL DT 20/160
+RIDMAL DT 40/320
+RIDMAL PLUS
+RIDODIA
+RIDOSMEC
+RIF-KID
+Rifa i-6 E
+RIFA-450 TABLETS ( RIFAMPICIN)
+RIFACAP-150
+RIFACIDAL 600
+Rifaden Plus Tabs
+Rifaden-300
+Rifaden-450
+Rifagut
+Rifagut 400
+Rifagut 550
+RIFAKEM 200
+RIFAKEM 400
+RIFAKEM 550
+Rifalan 10
+RIFALIN CAPSULES-450
+RIFALIV 550
+RIFAMAS
+Rifambeter Tablets
+Rifampicin
+RIFAMPICIN - 150
+RIFAMPICIN - 300
+Rifampicin , Isoniazid and Ethambutol Hydrochloride Tablets
+RIFAMPICIN & ISONIAZID TABLETS
+Rifampicin & Isoniazid Tablets IP
+Rifampicin 150 mg, Isoniazid 75 mg, Pyrazinamide 400 mg & Ethambutol HCL 275 mg
+Rifampicin 150mg , Isoniazid 75mg, Pyrazinamide 400mg & Ethambutol HCI 275mg USP
+Rifampicin 150mg / Isoniazid 75mg / Pyrazinamide 400mg Tablets
+Rifampicin 150mg, Isoniazid 75mg & Ethambutol Hydrochloride 275mg Tablets
+Rifampicin 150mg, Isoniazid 75mg & Pyrazinamide 400mg Tablets USP
+Rifampicin 150mg/ Isoniazid 75mg/ Pyrazinamide 400mg/ Ethambutol Hydrochloride  275mg USP Tablets
+Rifampicin 150mg/Isoniazid 75mg Tablets
+Rifampicin 150mg/Isoniazid 75mg/ Ethambutol HCL 275mg Tablets
+Rifampicin 300 mg & Isoniazid 150 mg Tablets
+Rifampicin 300mg/ Isoniazid 150mg Tablets
+Rifampicin 75mg , Isoniazid  50mg and  Pyrazinamide 150mg Dispersible  Tablets
+RIFAMPICIN AND ISONIAZID AND ETHAMBUTOL HCL TABLETS INT PH
+rifampicin capsule
+RIFAMPICIN CAPSULE
+Rifampicin Capsules 150 mg
+Rifampicin Capsules 150mg
+Rifampicin Capsules 300mg
+Rifampicin Eberth 300mg
+Rifampicin Eberth 600mg
+RIFAMPICIN IP 150 MG + ISONIAZIDE IP 300 MG TABLETS
+Rifampicin Tablets 150mg
+Rifampicin Tablets 300mg
+RIFAMPICIN TABLETS INT. PH 300 MG
+RIFAMPICIN TABLETS IP 100 MG
+RIFAMPICIN, ISONIAZID AND PYRIZINAMIDE TAB (CMBI PACK)
+Rifampicin, Isoniazid, Pyrazinamide And Ethambutol Tablets IP
+Rifampicin, Pyridoxine Hydrochloride and  Isoniazid  Tablets
+Rifampicine Sandoz  -  150 mg
+Rifampicine Sandoz -300 mg
+Rifampin
+RIFANIX-200
+RIFANIX-400
+RIFANIX-550
+RIFASNA Capsule
+Rifaxcin
+Rifaximin
+RIFAXIMIN & METRONIDAZOLE TABLETS
+Rifaximin 200mg Tablets
+Rifaximin 400mg Tablets
+Rifaximin 550mg Tablets
+Rifaximin Dispersible  200mg Tablets
+RIFAXIMIN TABLET 550 MG
+RIFAXIMIN TABLETS 200 mg
+RIFAXIMIN TABLETS 200 MG
+RIFAXIMIN TABLETS 400 mg
+RIFAXIMIN TABLETS 400 MG
+Rifaxin 300
+RIFAXlMlN TABLETS 400 MG
+RIFAZID CAP
+RIFAZID CAPSULE
+RIFAZID TABLETS
+RIFIDIA
+RIFIGON 400
+RIFIGON 550
+RIFIXIN
+Riflect 200
+Riflect 400
+RIFOD DRY SYRUP
+RIFOD DRY SYRUP 100mg
+RIGIDE 100
+RIGIDE 50
+RIGLODEM-10, ROSUBOLIC-10, RVS-10
+RIGLODEM-20, ROSUBOLIC-20, RVS-20
+RIGNOLIG Injection
+RIGNOLIG-A
+RIGOTAL 35 mg (For PFIZER Asia Manufacturing Ltd)
+RIHA TABLET
+Riha-SR Tablet
+RIHIB
+RIKDOX-100
+RIKDOX-200
+RIKODEINE Oral Liquid
+Rilif MR
+RILIMORF
+RILIMORF - 10 - SR
+RILIMORF - 30
+RILIMORF-30
+RILIMORF-30-SR
+RILIMORF-60
+RILIMORF-60-SR
+RILMENIDINE ZYDUS 1MG
+RILOVA 100/25
+RILOVIA 100/25
+RILOVIA 100/25 (Lopinavir 100mg/ Ritonavir 25mg Tablets)
+RILOVIA 200/50
+RILOVIA 200/50 (Lopinavir 200mg/ Ritonavir 50mg Tablets )
+RILTARED
+Rilutor 50
+Riluzole 50 mg film coated Tablets
+RILUZOLE MYLAN 50 mg
+Riluzole Sandoz  - 50 mg
+Riluzolo Mylan 50 mg
+RIMA
+RIMA DS CREAM
+RIMA PLUS
+RIMACTAN  -  150  mg
+RIMACTAN  -  300  mg
+Rimactan  - 150 mg
+Rimactan -  300 mg
+Rimactane  - 300 mg
+Rimactane  - 300 mg Capsules
+Rimactane -  300 mg
+Rimonid - 0.2% Eye Drops
+Rimonid Eye Drops
+Rimonid Ophthalmic Solution
+RIMTIB Tablets
+RIMTIB-4 FDC
+RINASAN ADULT
+RINASAN KID
+RINAVO
+Rinecol
+Rinemar
+Ring Guard Cream
+RINGOZONE
+RINICOLD 500
+RINICOLD 650
+RINICOLD HOTMIX (Lemon Flavour)
+RINICOLD HOTMIX (OrangeFlavour)
+RINICOLD HOTMIX (Pineapple Flavour)
+RINICOLD TABLETS
+RINIDOLAN
+Rinizide Forte -DT
+Rinizide Forte DT
+RINOCLINE
+RINOGRIP
+RINOGRIP ENFANT
+RINOGRIP SANS SUCRE
+RINOGRIP SF
+RINOMASE NASAL SPRAY
+Rinostop MK  Tab
+Rinostop PD Susp
+Rinostop syp
+Rinostop tab
+Rinostop Tab
+RINY
+Rinza
+RINZA
+RINZA Syrup
+RINZA-DM
+RINZA-PP DROPS
+RINZAKOFF SYRUP
+RINZOVAR
+RIOMET DUO 1
+RIOMET DUO 2
+RIOMET G
+RIOMET GF
+RIOMET OD 1000 mg
+Riomet OD 1000mg
+RIOMET OD 500 mg
+Riomet OD 850 mg
+Riomet OD 850mg
+RIOMET TRIO 2
+RIOPRED-1 GM
+RIOPRED-1 GM (Combipack)
+Riotase
+Riovir
+RIP TABLETS
+RIP-2250
+RIP-4500
+Ripe Kit
+Ripevil
+RIPIT 10 mg
+RIPIT 2,5 mg
+RIPIT 5 mg
+RIROXATOR 10
+RIROXATOR 15
+RIROXATOR 20
+RISCARE
+RISDAL 2
+RISDAL 4
+Risdizol
+RISDONE  LS
+RISDONE ?PLUS
+RISDONE MT-0.5
+RISDONE MT-1
+RISDONE MT-2
+RISDONE-1
+RISDONE-2
+RISDONE-3
+RISDONE-4
+RISDONE-FORTE
+RISDOPLUS
+Risedronaet Sodium Hemipentahydrate IP (Domestic)
+Risedronat Aurobindo 30 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risedronat Aurobindo 5 mg Filmtabletten (For Aurobindo Pharma GmbH)
+RISEDRONATE 35 BIOTECH
+Risedronate Aurobindo einmal wochentlich 35 mg Filmtabletten (For Aurobindo Pharma GmbH)
+RISEDRONATE MYLAN 35 mg
+Risedronate Sodium Hemipentahydrate USP (Domestic)
+Risedronate Sodium Hemipentahydrate USP (Export)
+Risedronate sodium tablets 35 mg
+RISEDRONATE ZYDUS FRANCE 35mg COMPRIME PELLICULE
+RISEDRONATE ZYDUS FRANCE 75mg COMPRIME PELLICULE
+Risedronato Aurobindo 35 mg (For Aurobindo Pharma (Italia) Srl)
+RISEDRONATO DE SODIO AUROBINDO 35 mg comprimido revestido por pelicula (For Aurobindo Pharma-Portugal)
+Risedronato Pfizer 30 mg	(For PFIZER Asia Manufacturing Ltd)
+Risedronato Pfizer 35 mg	(For PFIZER Asia Manufacturing Ltd)
+Risedronato Pfizer 5 mg  (For PFIZER Asia Manufacturing Ltd)
+RISEDRONATO SEMANAL AUROBINDO 35 mg comprimidos recubiertos con pelicula EFG (For Laboratorios Aurobindo, S.L)
+RISES 1
+RISES 2
+RISES 3
+RISES 4
+Rismia 1 mg
+Rismia 3 mg
+Rismyl 0.5 mg
+Rismyl 1 mg
+Rismyl 2 mg
+Risnia - 3
+Risnia - 4
+Risnia 0.5 mg
+Risnia 1
+Risnia 1 mg
+Risnia 2
+Risnia 2 mg
+Risnia 3 mg
+Risnia 4 mg
+Risnia-1
+RISNIA-1
+Risnia-2
+RISNIA-2
+Risnia-3
+RISNIA-3
+Risnia-4
+Risobon - 2
+RISOFOS
+Risofos - 35
+Risofos - 5
+Risofos 35
+Risofos-5
+Risol 20
+RISOL 20
+Rispemyl 0.5 mg
+Rispemyl 1 mg
+Rispemyl 2 mg
+RISPER-1
+RISPER-2
+RISPER-4
+Risperdone Pfizer 0.5 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Risperdone Pfizer 1 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Risperdone Pfizer 2 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Risperdone Pfizer 3 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Risperdone Pfizer 4 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Risperdone Pfizer 6 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Rispericare 1 mg
+Rispericare 2 mg
+Rispericare 3 mg
+Rispericare 4 mg
+RISPERIDON + PHARMA 1 mg FILMTABLETTEN
+RISPERIDON + PHARMA 2 mg FILMTABLETTEN
+RISPERIDON + PHARMA 3 mg FILMTABLETTEN
+RISPERIDON + PHARMA 4 mg FILMTABLETTEN
+Risperidon Aurobindo 0.5 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Aurobindo 1 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Aurobindo 2 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Aurobindo 3 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Aurobindo 4 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Aurobindo 6 mg Filmtabletten (For Aurobindo Pharma GmbH)
+Risperidon Bluefish 0,5 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon Bluefish 1 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon Bluefish 2 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon Bluefish 3 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon Bluefish 4 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon Bluefish 6 mg filmdragerade tabletter (For Bluefish Pharmaceuticals AB)
+Risperidon BMM Pharma 0.5 mg
+Risperidon BMM Pharma 1 mg
+Risperidon BMM Pharma 2 mg
+Risperidon BMM Pharma 3 mg
+Risperidon BMM Pharma 4 mg
+Risperidon Genera 1mg filmom oblo?ene tablete
+Risperidon Genera 2mg filmom oblo?ene tablete
+Risperidon Genera 3mg filmom oblo?ene tablete
+Risperidon Genera 4mg filmom oblo?ene tablete
+RISPERIDON MYLAN 1 mg
+RISPERIDON MYLAN 2 mg
+RISPERIDON MYLAN 3 mg
+RISPERIDON MYLAN 4 mg
+Risperidon Pfizer 0.25 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 0.5 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 0.5 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 1 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 1 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 2 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 3 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 3 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 4 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 4 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 6 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidon Pfizer 6 mg Filmtabletten (For PFIZER Asia Manufacturing Ltd)
+Risperidona Aphar 1 mg comprimidos recubiertos con pelicula EFG
+Risperidona Aphar 3 mg comprimidos recubiertos con pelicula EFG
+RISPERIDONA AUROBINDO 0.5 mg COMPRIMIDO REVESTIDO POR PELICULA (For Aurobindo Pharma-Portugal)
+RISPERIDONA AUROBINDO 1 mg COMPRIMIDO REVESTIDO POR PELICULA (For Aurobindo Pharma-Portugal)
+RISPERIDONA AUROBINDO 2 mg COMPRIMIDO REVESTIDO POR PELICULA  (For Aurobindo Pharma-Portugal)
+RISPERIDONA AUROBINDO 3 mg COMPRIMIDO REVESTIDO POR PELICULA (For Aurobindo Pharma-Portugal)
+RISPERIDONA AUROBINDO 4 mg COMPRIMIDO REVESTIDO POR PELICULA  (For Aurobindo Pharma-Portugal)
+RISPERIDONA BASI 1 mg
+RISPERIDONA BASI 2 mg
+RISPERIDONA BASI 3 mg
+RISPERIDONA BLUEPHARMA COMPRIMIDOS REVESTIDOS POR PELICULA 1 mg
+RISPERIDONA BLUEPHARMA COMPRIMIDOS REVESTIDOS POR PELICULA 2 mg
+RISPERIDONA BLUEPHARMA COMPRIMIDOS REVESTIDOS POR PELICULA 3 mg
+RISPERIDONA CICLUM 2.0 mg
+Risperidona Flas Mylan 0.5 mg
+Risperidona Flas Mylan 1 mg
+Risperidona Flas Mylan 2 mg
+Risperidona Flas Mylan 3 mg
+Risperidona Flas Mylan 4 mg
+Risperidona Mylan 0.5 mg
+Risperidona Mylan 1 mg
+Risperidona Mylan 2 mg
+Risperidona Mylan 3 mg
+Risperidona Mylan 4 mg
+Risperidona Mylan 6 mg
+RISPERIDONE
+Risperidone - DRA 1 mg tablets
+Risperidone - DRA 2 mg tablets
+Risperidone - DRA 3 mg tablets
+Risperidone - DRA 4 mg tablets
+Risperidone & Trihexyphenidyl Hydrochloride
+risperiDONE 0.25mg
+risperiDONE 0.5mg
+RISPERIDONE 0.5mg FILM COATED TABLETS
+RISPERIDONE 1 MG
+Risperidone 1 mg (For Aurobindo Pharma Malta Ltd)
+risperiDONE 1mg
+RISPERIDONE 1mg FILM COATED TABLETS
+Risperidone 1mg Tablets USP
+RISPERIDONE 2 MG
+Risperidone 2 mg (For Aurobindo Pharma Malta Ltd)
+risperiDONE 2mg
+Risperidone 2mg and Trihexyphenidyl 2mg Tablets
+Risperidone 2mg Tablets
+Risperidone 2mg Tablets USP
+RISPERIDONE 3 MG
+risperiDONE 3mg
+Risperidone 3mg and Trihexyphenidyl 2mg Tablets
+Risperidone 3mg Tablets USP
+risperiDONE 4mg
+Risperidone 4mg and Trihexyphenidyl 2mg Tablets
+Risperidone 4mg Tablets USP
+RISPERIDONE 6mg FILM COATED TABLETS
+RISPERIDONE AUROBINDO 3 mg COMPRIMIDO REVESTIDO POR PELICULA (For Aurobindo Pharma-Portugal)
+RISPERIDONE AUROBINDO 4 mg COMPRIMIDO REVESTIDO POR PELICULA  (For Aurobindo Pharma-Portugal)
+RISPERIDONE AUROBINDO tablets 4 mg (For Aurobindo Pharma (Italia) Srl)
+RISPERIDONE BP
+Risperidone Dr Reddy s 1 mg compresse rivestite con film
+Risperidone Dr Reddy s 2 mg compresse rivestite con film
+Risperidone Dr Reddy s 3 mg compresse rivestite con film
+Risperidone Dr Reddys 4 mg compresse rivestite con film
+RISPERIDONE EP
+RISPERIDONE EP/BP
+RISPERIDONE GENERICHEALTH  1MG
+RISPERIDONE GENERICHEALTH  3MG
+RISPERIDONE GENERICHEALTH  4MG
+RISPERIDONE GENERICHEALTH 2MG
+RISPERIDONE LUPIN
+Risperidone Mouth Dissolving Tablets 2 mg
+Risperidone Mylan 0.5 mg
+Risperidone Mylan 1 mg
+Risperidone Mylan 2 mg
+Risperidone Mylan 3 mg
+Risperidone Mylan 4 mg
+RISPERIDONE PFIZER 0.25 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 0.5 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 1 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 2 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 3 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 4 mg (For PFIZER Asia Manufacturing Ltd)
+RISPERIDONE PFIZER 6 mg (For PFIZER Asia Manufacturing Ltd)
+Risperidone Tablets 1mg ?AMEL
+Risperidone Tablets 2  and 3 and 4 mg (Risnia-2 and 3 and 4)
+Risperidone Tablets 2mg ?AMEL?
+Risperidone Tablets 3mg ?AMEL?
+RISPERIDONE TABLETS 4mg
+RISPERIDONE USP
+RISPERIDONE ZYDUS 1MG TABLETS
+RISPERIDONE ZYDUS 1mg, COM PRIME PELLICULE SECABLE
+RISPERIDONE ZYDUS 2MG TABLETS
+RISPERIDONE ZYDUS 2mg, COM PRIME PELLICULE SECABLE
+RISPERIDONE ZYDUS 3MG TABLETS
+RISPERIDONE ZYDUS 4 MG, COM PRIME PELLICULE SECABLE
+RISPERIDONE ZYDUS 4MG TABLETS
+Risperimed 1
+Risperimed 2
+Risperimed 3
+Risperimed 4
+RISPERMAX
+RISPEVIC
+RISPNZ ORAL  LIQUID
+RISPOND
+RISPOND-1 (For Nepal Only)
+RISPOND-2 (For Nepal Only)
+RISPOND-3 (For Nepal Only)
+RISPOND-4 (For Nepal Only)
+RISPONZ 1
+RISPONZ 1 OD TABLETS
+RISPONZ 1 TABLETS
+RISPONZ 2
+RISPONZ 2 TABLETS
+RISPONZ 3
+RISPONZ 3 TABLETS
+RISPONZ 4
+RISPONZ 4 TABLETS
+RISPONZ Oral Liquid
+RISTAB 2
+Risun - 1
+Risun - 2
+Risun - 3
+Risun - 4
+RITE - O - CEF-100
+RITE - O - CEF-200
+RITE-O-CEF 100
+RITE-O-CEF 200
+RITE-O-CEF 50
+RITE-O-CEF DRY SYRUP
+RITE-O-CEF-CV 100 DT
+Ritebeat 100
+Ritebeat 200
+RITEBEAT 200
+RITECEF -1000
+RITECEF -500
+RITECEF 1 G
+RITEDROX 125
+RITEDROX-125
+RITEDROX-250
+RITEDROX-500
+RITEMED  - 50 mg
+Ritemed - Felodipine Extended Release Tablets USP 10 mg
+RITEMED AZITHROMYCIN DIHYDRATE FILM-COATED TABLET (Azithromycin Tablets 500mg)
+RITEZIM ? 1000
+RITEZIM ? 500
+RITEZIM ?250
+RITHEM 25
+RITHEM 50
+RITIL 125
+RITIL 125 DRY SYRUP
+RITIL 500
+RITMAX TABLETS 100 mg
+RITMILAN 100
+RITMILAN 50
+Ritoataz (Export)
+RITOCEF 100 TABLETS
+RITOCEF 200 TABLETS
+Ritodrine Hydrochloride BP
+Ritodrine Hydrochloride JP
+Ritodrine Hydrochloride USP
+RITOGEL
+Ritomune
+Ritomune - 100
+Ritomune - R 100
+Ritonavir 100mg/ Atazanavir 300mg Tablets (ZATONAV)
+Ritonavir Mylan 100 mg
+Ritonavir Servimedic Capsules
+RITONAVIR TABLETS IP 100 mg
+Ritonavir Tablets USP 100 mg
+Ritonavir Tablets USP 100mg
+Ritonavox
+Ritonax - 100
+Ritonax 100
+RITOP 100
+RITOP 25
+Ritovir
+RITROD
+RITZA 10
+RITZA 5
+RITZA-MD 10
+RIV AL TO 10mg Tabl.ets
+RIV AL TO 15mg Tablets
+RIV AL TO 20mg Tablets
+Riva 15
+Riva 20
+RIVA-Alprazolam
+RIVA-ALPRAZOLAM
+RIVA-ARIPIPRAZOLE 2mg (Aripiprazole Tablets 2mg)
+RIVA-ATORVASTATIN 10 mg
+RIVA-ATORVASTATIN 20 mg
+RIVA-ATORVASTATIN 40 mg
+RIVA-ATORVASTATIN 80 mg
+Riva-Azithromycin 250 mg
+Riva-Celecoxib 100 mg
+Riva-Celecoxib 200 mg
+RIVA-CIPROFLOXACIN 500 mg
+Riva-Clopidogrel
+RIVA-Escitalopram 10 mg
+RIVA-Escitalopram 20 mg
+RIVA-MONTELUKAST FC
+RIVA-MOXIFLOXACIN
+RIVA-ONDANSETRON
+RIVA-PAROXETINE 10 mg
+RIVA-Paroxetine 10 mg (Export)
+RIVA-Paroxetine 20 mg
+RIVA-PAROXETINE 20 mg
+RIVA-Paroxetine 30 mg (Export)
+RIVA-PAROXETINE 30mg
+Riva-ROSUVASTATIN 10 mg
+Riva-ROSUVASTATIN 20 mg
+Riva-ROSUVASTATIN 40 mg
+Riva-ROSUVASTATIN 5 mg
+RIVA-SILDENAFIL 100 mg
+RIVA-SILDENAFIL 100mg
+RIVA-SILDENAFIL 25 mg
+RIVA-SILDENAFIL 50 mg
+RIVACRIST
+RIVALEKT
+RIVALEKT 100
+RIVALON 1.5 mg Capsules
+RIVALON 1.5mg Capsules
+RIVALON 3mg Capsules
+RIVALTO-10
+RIVALTO-15
+RIVALTO-20
+Rivamer 1.5
+Rivamer 3
+Rivamer 3.0
+RIVAMIL 1.5 mg
+RIVAMIL 3 mg
+RIVAMIL 4.5 mg
+RIVAMIL 6 mg
+RIVAMUS
+RIVAR 10
+RIVAR 15
+RIVAR 20
+RIVARA 10
+RIVARA 15
+RIVARA 20
+RIVARED
+Rivaroxaban
+RIVAROXABAN - IH
+Rivaroxaban 10mg tablets
+Rivaroxaban 15mg tablets
+Rivaroxaban 2.5 mg
+Rivaroxaban 2.5mg tablets
+RIVAROXABAN 20 mg TABLETS
+Rivaroxaban 20mg tablets
+Rivaroxaban beta Filmtabletten 10 mg
+Rivaroxaban beta Filmtabletten 15 mg
+Rivaroxaban beta Filmtabletten 2.5 mg
+Rivaroxaban beta Filmtabletten 20 mg
+RIVAROXABAN DR REDDY?S 10 MG
+RIVAROXABAN DR REDDY?S 15 MG
+RIVAROXABAN DR REDDY?S 20 MG
+Rivaroxaban ISIO 10
+Rivaroxaban ISIO 15
+Rivaroxaban ISIO 20
+RIVAROXABAN MICRO 10
+RIVAROXABAN MICRO 15
+RIVAROXABAN MICRO 20
+Rivaroxaban Reddy 10 mg filmdragerad tablett
+Rivaroxaban Reddy 10 mg filmom obalen tablety
+Rivaroxaban Reddy 10 mg Filmtabletten
+Rivaroxaban Reddy 10 mg potahovan tablety
+Rivaroxaban Reddy 10 mg tabletki powlekane
+Rivaroxaban Reddy 15 mg filmdragerad tablett
+Rivaroxaban Reddy 15 mg filmom obalen tablety
+Rivaroxaban Reddy 15 mg Filmtabletten
+Rivaroxaban Reddy 15 mg potahovan tablety
+Rivaroxaban Reddy 15 mg tabletki powlekane
+Rivaroxaban Reddy 2.5 mg filmdragerad tablett
+Rivaroxaban Reddy 2.5 mg filmom obalen tablety
+Rivaroxaban Reddy 2.5 mg Filmtabletten
+Rivaroxaban Reddy 2.5 mg potahovan tablety
+Rivaroxaban Reddy 2.5 mg tabletki powlekane
+Rivaroxaban Reddy 20 mg Filmtabletten
+Rivaroxaban Reddy 20 mg potahovan tablety
+Rivaroxaban Reddy 20 mg tabletki powlekane
+Rivaroxaban Tablets 10 mg
+Rivaroxaban Tablets 15 mg
+Rivaroxaban Tablets 2.5 mg
+Rivaroxaban Tablets 20 mg
+Rivaroxaban Tablets Ph. Eur 2.5 mg / 10 mg / 15 mg / 20 mg
+RIVAROXABAN-NIKA
+RIVARTOR 10
+RIVARTOR 15
+RIVARTOR 20
+RIVARTOR-10
+RIVARTOR-15
+RIVARTOR-20
+Rivasmine - 6.0
+Rivasmine 1.5
+Rivasmine 3.0
+Rivasmine 4.5 mg
+Rivasmine 6.0 mg
+RIVASMINE-1.5
+RIVASMINE-3.0
+RIVASMINE-4.5
+RIVASMINE-6.0
+Rivast 4.5
+RIVASTIGMIN 1.5 mg CAPSULE, HARD
+RIVASTIGMIN 3 mg CAPSULE, HARD
+Rivastigmin beta 1.5mg Hartkapseln
+Rivastigmin beta 3 mg Hartkapseln
+RIVASTIGMINA 1.5 mg
+RIVASTIGMINA COMBIX 1.5MG CÁPSULAS DURAS
+RIVASTIGMINA COMBIX 3 MG CÁPSULAS DURAS
+RIVASTIGMINA COMBIX 4.5 MG CÁPSULAS DURAS
+RIVASTIGMINA COMBIX 6MG CAPSULAS DURAS
+Rivastigmine
+Rivastigmine 10
+Rivastigmine 15
+Rivastigmine 20
+Rivastigmine 5
+Rivastigmine beta 4.5mg hartkapseln
+Rivastigmine Hard Capsules 4.5mg
+Rivastigmine Hydrogen Tartrate
+RIVASTIGMINE HYDROGEN TARTRATE
+RIVASTIGMINE HYDROGEN TARTRATE Ph.Eur.
+RIVASTIGMINE ZYDUS 1.5MG, GELULE
+RIVASTIGMINE ZYDUS 3MG, GELULE
+RIVASTIGMINE ZYDUS 4.5MG, GELULE
+RIVASTIGMINE ZYDUS 6MG, GELULE
+RIVATOR 10
+RIVATOR 15
+RIVATOR 20
+RIVAXAB - 10 mg
+RIVAXAB - 10 MG
+RIVAXAB - 15 mg
+RIVAXAB - 15 MG
+RIVAXAB - 2.5 mg
+RIVAXAB - 2.5 MG
+RIVAXAB - 20 mg
+RIVAXAB - 20 MG
+Rivaxored
+RIVAXORED
+Rivaxored 10
+Rivaxored 15
+RIVAXORED 2.5
+Rivaxored 20
+RIVAXOTOR 10
+RIVAXOTOR 15
+RIVAXOTOR 20
+RIVDOM 500 (EXPORT)
+RIVERA 1.5
+RIVERA 3
+RIVERA 4.5
+RIVERA 6
+RIVOFLOX TZ FORTE
+RIVOFLOX- 400 Tablets
+RIVOFLOX-200
+RIVOFLOX-200 Tablets
+RIVOFLOX-400
+Rivonat
+Rivotril 0.25
+Rivotril 0.25 mg tablet
+RIVOTRIL 0.5
+RIVOTRIL 2
+Rivoxan 10
+Rivoxan 15
+Rivoxan 20
+Rixadone 0.5 mg
+Rixadone 1 mg
+Rixadone 2 mg
+Rixadone 3 mg
+Rixadone 4 mg
+RIXDERA
+RIYKOPHEN
+RIZA 10
+RIZA 5
+Rizact-10
+RIZACT-10 Tablets
+RIZALAR - 5
+Rizamelt 10 mg
+Rizamelt 5 mg
+RIZAPAN
+Rizapan 10
+Rizapex 10
+Rizaptan-10
+Rizaptan-5
+RIZAT-10 Tablets
+RIZATRIPTAN / GENEPHARM 10 mg
+RIZATRIPTAN / GENEPHARM 5 mg
+Rizatriptan Benzoate
+Rizatriptan Benzoate Tablets 5 and 10 mg
+RIZATRIPTAN MAX MYLAN 10 mg
+RIZATRIPTAN MAX MYLAN 5 mg
+RIZATRIPTAN MYLAN 10 mg
+Rizatriptan Mylan 5 mg
+RIZATRIPTAN MYLAN GENERICS 5 mg
+Rizatriptan Mylan ODT 10 mg
+Rizatriptan Mylan ODT 5 mg
+RIZATRIPTAN SMELT TAB MYLAN 10 mg
+RIZATRIPTAN SMELT TAB MYLAN 5 mg
+Rizatriptan Tablets 10 mg
+RIZATRIPTAN- HORMOSAN 10 mg TABLETS
+RIZATRIPTAN-HORMOSAN 5 mg TABLETS
+RIZCET / LEVOCETIRIZINE DIHYDROCHLORIDE TABLETS 5 MG
+RIZIN
+Rizmig 10
+Rizmig 5
+RIZOMIDE EYE DROP
+RIZORA-10
+RIZORA-5
+RM COM
+RNCOLD PLUS
+RO-MIFEN-500
+ROBAF
+ROBAFENAC
+ROBAFLEX TABLETS
+ROBB HOT CREAM
+ROBB ROLL ON
+Robestar  10
+Robestar 20
+Robi
+ROBIMEP
+ROBOCID, G ? TUSSIN, ALMACID
+ROBOGEN
+ROBOL
+Robol,Bildox,Findox,Doxomac,Doxonova,Doxorubicin mili,Doxorubicin avant
+Robol,Doxorubicin-AAR
+ROCALTROL 0.25 MCG
+ROCHOLE 10
+Rociderm Ointment
+ROCIFLEX
+ROCIN
+ROCK T
+ROCKOX
+ROCKOX FORTE
+ROCSUR
+ROCSUR 50 mg
+ROCSUR GLAND
+ROCTHEM
+ROCUGIS
+ROCUJECT 10 mg
+ROCUJECT 50 mg
+ROCUJECT 50mg
+ROCUNET 100 mg / 10ml
+ROCUNET 50 mg/ 5ml
+ROCUNEX
+ROCUNIUM
+ROCUR
+ROCURON
+ROCURON N
+ROCURONI UM SP
+ROCURONI UM-KGP
+ROCURONIO
+Rocuronium 50 IV Biotech
+Rocuronium bromide solution for Injection/Infusion 10 mg/ml, 10 ml PFS
+Rocuronium bromide solution for Injection/Infusion 10 mg/ml, 5 ml PFS
+ROCURONIUM KGP
+ROCURONIUM SP
+ROCURONIUM-KGP
+Rocut 20 mg
+ROCUTROY
+RODERA 5
+RODERA 5 mg
+ROFF* 12.5 mg
+ROFF* 25 mg
+Rofine 1g
+Roflucan-150
+Roflucan-50
+Roflumilast
+ROFMIL
+ROFUXIME
+Rogart
+ROGECIN
+ROGICURIUM
+ROGIPARIN
+ROGYL 200
+ROGYL 250
+ROGYL 400
+ROGYL 500
+ROGYL-200
+ROGYL-250
+ROGYL-400
+ROIPAR
+ROIPAR 1000
+Roipar 125
+ROIPAR 500
+ROKCER 10
+ROKCER 5
+ROKCIN ? 300 TABLETS
+Roko
+ROKO
+Roko Kit Tablet
+ROLAK-P, REALS, KETOROLAC, KETRO
+ROLAX
+ROLEDRON
+Roles L
+Rolexin 500
+ROLEXIN-250
+ROLIDON
+ROLIFIN
+Roliflo OD 4
+Roliflo OD-2
+Roliflo OD-4
+Rolin Anastrozole 1 mg
+Roliten 1
+Roliten 1mg
+Roliten 2
+Roliten 2mg
+Roliten OD 2
+Roliten OD 4
+ROLITEN TABLETS 1 mg
+ROLITEN TABLETS 2 mg
+ROLNAC
+ROLOD-COX 15
+ROMAPEN
+ROMAPEN 1 g
+ROMAPEN 1g
+ROMAPEN 500
+ROMAZ - 100
+ROMAZ - 25
+ROMAZ - 50
+ROMAZ-50
+ROMERAN
+ROMERO
+Romesec 10
+ROMESEC 20
+ROMESTIN 10
+ROMESTIN 20
+ROMESTIN 5
+ROMETREX
+ROMICRON
+ROMIFIZ
+ROMILAST 10 m
+ROMILAST 4 mg
+ROMILAST 5 mg
+ROMILAST B-10
+ROMILAST B-5
+Romilast L 10
+ROMINAZIT SUSPENSION
+Romycin -150
+Romycin -300
+Romycin -Kid
+ROMYTOP PLUS GEL
+ron(III) Hydroxide Polymaltose complex
+RONADIUM
+Ronadol
+RONAKCLOX
+RONASH
+RONCOLD-KID
+Ronem
+RONEM
+RONEM (1 g)
+RONEM (500 mg)
+RONEM, Powder for Solution for Infusion
+Ronem, Powder for Solution for Injection or Infusion
+Ronem,Merospey,Venorem,Menam, Resronem ,Vopenem
+Ronem,Merospey,Venorem,Menam,Merom,Jairon
+RONEX
+Ronfit Forte
+RONFIT FORTE SPRAY
+Ronimol
+Ronimol 650
+Ronipod 0.25 mg
+Ronipod 0.5 mg
+Ronipod 1 mg
+Ronipod 2 mg
+Ronipod 5 mg
+RONMAX EXTRA
+RONYMAL SUSPENSION
+RONZOLE
+ROPANLA Injection
+Ropark 0.25
+Ropark 0.50
+Ropark 1
+Ropark 2
+Ropark XL 1
+Ropark XL 2
+Ropark XL 4
+ROPEM
+ROPENEFIX
+ROPENEM
+ROPENTRONN
+ROPHAMOL DROPS
+ROPICAIN
+Ropicain 0.5
+Ropicain-0.5%
+Ropicain-0.75%
+ROPIN 0.2
+ROPIN 0.2%
+ROPIN 0.25 mg
+ROPIN 0.5
+ROPIN 0.5 mg
+ROPIN 0.5%
+ROPIN 0.75
+ROPIN 0.75%
+ROPIN 1 mg
+ROPIN 2 mg
+ROPIN 5 mg
+ROPIN HEAVY
+ROPIN HEAVY 0.75%
+Ropinirol Aurobindo 0.25mg comprimido revestido por pelicula (For Aurobindo Pharma-Portugal)
+Ropinirol Aurobindo 0.5mg comprimido revestido por pelicula 	(For Aurobindo Pharma-Portugal)
+ROPINIROL HEUMANN 0.25 mg FILMTABLETTEN
+ROPINIROL HEUMANN 0.5 mg FILMTABLETTEN
+ROPINIROL HEUMANN 1 mg FILMTABLETTEN
+ROPINIROL HEUMANN 2 mg FILMTABLETTEN
+ROPINIROL MYLAN 0.5 mg
+Ropinirole
+ROPINIROLE  ZYDUS 5 MG, COMPRIME PELLICULE
+ROPINIROLE 0.5 mg FILM-COATED TABLETS
+ROPINIROLE 1 mg FILM-COATED TABLETS
+ROPINIROLE 2 mg FILM-COATED TABLETS
+ROPINIROLE GENERIS 0.5 mg
+Ropinirole Hydrochloride
+ROPINIROLE HYDROCHLORIDE
+ROPINIROLE HYDROCHLORIDE Ph.Eur
+ROPINIROLE HYDROCHLORIDE USP
+ROPINIROLE MYLAN 0.5 mg
+ROPINIROLE ZYDUS 0.25MG TABLETS
+ROPINIROLE ZYDUS 0.5 MG TABLETS
+ROPINIROLE ZYDUS 1MG TABLETS
+ROPINIROLE ZYDUS 2MG TABLETS
+ROPINIROLO MYLAN GENERICS 1 mg
+ROPINIROLO MYLAN GENERICS 5 mg
+ROPINSON 0.25 mg
+ROPINSON 0.5 mg
+ROPINSON 1 mg
+ROPINSON 2 mg
+ROPISON TABLETS 1 MG
+ROPISON TABLETS 2 MG
+ROPISON TABLETS 5 MG
+Ropivacaine Hydrochloride Injection USP
+RORABI
+RORELAX
+ROROX
+Rosacol 10 mg
+Rosacol 20 mg
+Rosacol 40 mg
+Rosacol 5 mg
+ROSADOL
+Rosafe-40 Tablets
+ROSALTA 20
+ROSALTA 5
+ROSAMAX-BRESTON
+ROSAMID-40 / FUROSEMIDE TABLETS BP 40 MGROSAMID-40 / FUROSEMIDE TABLETS BP 40 MG
+ROSART 25
+ROSART 50
+ROSAT-10
+ROSAT-5
+Rosave 10
+Rosave 20
+Rosave 40
+Rosave 5
+Rosave F 10
+Rosave F 5
+Rosave F5
+ROSDIUM
+ROSEANA
+Roseday - 10
+Roseday - 20
+Roseday - 5
+Roseday-10
+Roseday-20
+Roseday-5
+ROSEDEMIA 10
+ROSEIRON
+ROSELLE
+Rosemide orodispersible Tablets 2 mg
+ROSEMIDE ORODISPERSIBLE TABLETS 2mg
+ROSEMIDE ORODISPERSIBLE TABLETS 4mg
+Rosen-10 Tablets
+ROSHAL 10 mg
+ROSHAL 20 mg
+ROSHAL 5 mg
+ROSIFEN
+Rosifen Gel
+Rosiglitazone 2mg and metformin Hydrochloride 500mg Tablets
+ROSILOR 20 mg
+Rosimide orodispersible Tablets
+ROSITA-F
+Rosiva-10
+Rosiva-20
+ROSIZEX-10
+ROSIZEX-20
+ROSMED 10 MG
+ROSMED 20 MG
+ROSMED 5 MG
+ROSMID
+ROSODEAL
+ROSODEAL 10
+ROSRIN PLUS
+ROSSUWELL 10
+ROSSUWELL 20
+ROSTAR 10
+ROSTAR 20
+ROSTAR 40
+ROSTAR 5
+ROSTAR* 10 mg
+ROSTAR* 20 mg
+ROSTAR* 5 mg
+ROSTAR*20
+ROSTAT
+ROSTAT 10
+ROSTAT 20
+ROSTAT 5
+ROSTAT 5 MG
+ROSTAT-10
+ROSTAT-20
+ROSTOR  10 mg
+ROSTOR 10
+ROSTOR 10mg
+ROSTOR 20
+Rostor 20 mg
+ROSTOR 20mg
+Rostor 40 mg
+ROSTOR 40mg
+ROSTOR 5 mg
+ROSTOR 5mg
+ROSTRAL 10
+ROSUBEST 10
+ROSUBEST 20
+Rosucach 10
+Rosucach 20
+Rosucach 5
+ROSUCARE DS
+ROSUCARE FORTE
+ROSUCARE-20
+ROSUCARE-5
+ROSUCARN
+ROSUCHOL 10
+ROSUCHOL 20
+ROSUCHOL 40
+ROSUCHOL 5
+ROSUCHOL CL 10/75
+ROSUCHOL CL 20/75
+ROSUCOL 10
+ROSUCOL 20
+ROSUCOL 5
+ROSUCOR
+ROSUCOR 10
+ROSUCOR 20
+ROSUCOR 5
+ROSUCOR TABLET 10 mg
+ROSUCOR TABLET 20 mg
+ROSUCORE 10
+ROSUDOC-F-10
+ROSUFEN 10
+ROSUFEN 10/160
+ROSUFEN 20
+ROSUFEN 20/160
+ROSUFIT 10
+ROSUFIT 20
+Rosugard 10
+Rosugard 5
+ROSUGEN 10 mg
+Rosugen 10mg
+ROSUGEN 20 mg
+Rosugen 20mg
+Rosugen 40 mg
+ROSUGEN 40 mg
+Rosugen 5 mg
+ROSUGEN 5 mg
+ROSUGOL TRIO 10.
+ROSUGOL TRIO 20.
+ROSUGREL 10
+ROSUGREL 20
+Rosuguard1o
+ROSUKAA 10
+ROSUKAA 20
+ROSUKAA 5
+ROSUKAA-10
+ROSUKAA-5
+Rosuless F 10/160
+ROSULESS F 10/160
+Rosuless F 20/160
+Rosulip 10
+Rosulip 20
+Rosulip 40
+Rosulip 5
+Rosulip ASP 150
+Rosulip ASP 75
+Rosumac 10
+ROSUMAC 10
+Rosumac 10 mg
+Rosumac 20
+Rosumac 20 mg
+Rosumac 40
+Rosumac 40 mg
+Rosumac 5
+ROSUMAC 5
+Rosumac 5 mg
+ROSUMARK-10
+ROSUMARK-5
+Rosunoor 10 mg
+Rosunoor 20 mg
+Rosunox-10
+Rosunox-20
+Rosunox-5
+ROSUPRIN 10
+ROSUPRIN 10/80
+ROSUPRIN 20/80
+ROSURAY 10
+ROSURIGHT-10
+Rosustat 10
+Rosustat 20
+Rosustat 40
+Rosustat 5
+Rosutar
+ROSUTIN -20
+ROSUTIN-10
+ROSUTIN-40
+ROSUTOP-10
+ROSUTOR 10
+ROSUTOR 20
+ROSUTOR 5
+ROSUTOR CL 10/75
+ROSUTOR CL 20/75
+ROSUTOR CL 5/75
+ROSUTOR F 10
+ROSUTOR F 5
+ROSUTOR TRIO 10/75
+ROSUTOR TRIO 5/75
+ROSUTOR-A
+rosutrust-10 tablet
+ROSUTRUST-20 TABLETS
+ROSUTRUST-5 TABLETS
+ROSUVACEC 10
+ROSUVACEC 20
+ROSUVACEC 40
+ROSUVAMARK 10
+ROSUVAMARK 20
+ROSUVAMARK 5
+ROSUVAMAX 10
+ROSUVAMAX 20
+ROSUVAS  10
+ROSUVAS  40
+ROSUVAS  5
+Rosuvas 10
+Rosuvas 20
+Rosuvas 40
+Rosuvas 5
+Rosuvas EZ
+Rosuvas F 10
+Rosuvas F 20
+Rosuvas F 5
+Rosuvastatatin Tablets IP 10 mg
+Rosuvastatatin Tablets IP 20 mg
+Rosuvastatin  BP tablets 10 mg
+Rosuvastatin , clopidogrel & aspirin capsules
+ROSUVASTATIN ? UNICHEM 10
+ROSUVASTATIN ? UNICHEM 20
+ROSUVASTATIN ? UNICHEM 40
+ROSUVASTATIN ? UNICHEM 5
+Rosuvastatin & Aspirin (EC) capsules
+Rosuvastatin & Clopidogrel capsules
+Rosuvastatin & Fenofibrate
+Rosuvastatin & Fenofibrate  Tablets
+Rosuvastatin & Fenofibrate Tablets IP
+ROSUVASTATIN & FENOFIBRATE TABLETS IP
+ROSUVASTATIN 10 MG AND ASPIRIN 80 MG TABLETS
+ROSUVASTATIN 10 mg FILM-COATED TABLETS
+ROSUVASTATIN 20 mg FILM-COATED TABLETS
+ROSUVASTATIN 20-JDS
+ROSUVASTATIN 20mg TABLETS
+ROSUVASTATIN 40 mg FILM-COATED TABLETS
+ROSUVASTATIN 5 mg FILM-COATED TABLETS
+Rosuvastatin 5-KGP
+ROSUVASTATIN AND ASPIRIN ( EC) CAPSULES
+Rosuvastatin and Aspirin Capsules
+Rosuvastatin And Clopidogrel
+Rosuvastatin and Clopidogrel Capsules
+Rosuvastatin and Ezetimibe Capsules
+Rosuvastatin and Fenofibrate tablets
+Rosuvastatin and Fenofibrate Tablets
+Rosuvastatin And Fenofibrate Tablets
+Rosuvastatin and Fenofibrate tablets 10/160
+Rosuvastatin and Fenofibrate Tablets I.P.
+Rosuvastatin BP tablets 20 mg
+Rosuvastatin BP tablets 5 mg
+Rosuvastatin Calcium
+ROSUVASTATIN CALCIUM
+Rosuvastatin calcium & Aspirin capsules
+Rosuvastatin Calcium & Aspirin Capsules
+Rosuvastatin Calcium & Clopidogrel Bisulphate Capsules
+Rosuvastatin Calcium & Fenofibrate Tablets
+Rosuvastatin Calcium 10 mg and Aspirin 150 mg Capsules
+Rosuvastatin Calcium 10 mg and Aspirin 75 mg Capsules
+Rosuvastatin calcium 10mg , Aspirin 75mg and Clopidogrel Bisulphate 75mg  capsules
+Rosuvastatin Calcium 10mg Tablets
+Rosuvastatin Calcium 20 mg Tablets
+Rosuvastatin calcium 20mg , Aspirin 75mg and Clopidogrel Bisulphate 75mg  capsules
+Rosuvastatin calcium 20mg & Aspirin 150mg capsules
+Rosuvastatin calcium 20mg & Aspirin 75mg capsules
+Rosuvastatin Calcium Tablets 10 mg
+Rosuvastatin Calcium Tablets 20 mg
+Rosuvastatin Calcium Tablets 40 mg
+Rosuvastatin Calcium Tablets 5 mg
+Rosuvastatin Calcium, Aspirin & Clopidogrel Capsules
+ROSUVASTATIN CLOPIDOGREL ASPIRIN CAPSULES
+Rosuvastatin Generic Health 10 mg
+Rosuvastatin Generic Health 20 mg
+Rosuvastatin Generic Health 40 mg
+Rosuvastatin Generic Health 5 mg
+Rosuvastatin GH
+ROSUVASTATIN HEUMANN 10 mg
+ROSUVASTATIN HEUMANN 10 mg FILMTABLETTEN
+ROSUVASTATIN HEUMANN 20 mg
+ROSUVASTATIN HEUMANN 20 mg FILMTABLETTEN
+ROSUVASTATIN HEUMANN 40 mg
+ROSUVASTATIN HEUMANN 40 mg FILMTABLETTEN
+ROSUVASTATIN HEUMANN 5 mg
+ROSUVASTATIN HEUMANN 5 mg FILMTABLETTEN
+Rosuvastatin Macleods 10 mg Filmtabletten
+Rosuvastatin Macleods 20 mg filmtabletten
+Rosuvastatin Macleods 40 mg filmtabletten
+Rosuvastatin Macleods 5 mg filmtabletten
+Rosuvastatin Mylan 10 mg
+ROSUVASTATIN MYLAN 10 MG FILM-COATED TABLETS
+Rosuvastatin Mylan 20 mg
+ROSUVASTATIN MYLAN 20MG FILM-COATED TABLETS
+Rosuvastatin Mylan 40 mg
+ROSUVASTATIN MYLAN 40MG FILM-COATED TABLETS
+Rosuvastatin Mylan 5 mg
+ROSUVASTATIN MYLAN 5MG FILM-COATED TABLETS
+Rosuvastatin ratiopharm 20mg
+Rosuvastatin ratiopharm 40mg
+Rosuvastatin ratiopharm 5mg
+Rosuvastatin Tab
+Rosuvastatin Tab 20 mg
+Rosuvastatin Tablet IP 10 mg
+Rosuvastatin Tablet IP 20 mg
+ROSUVASTATIN TABLETS 10 mg
+ROSUVASTATIN TABLETS 20mg
+Rosuvastatin Tablets 5 and 10 mg
+ROSUVASTATIN TABLETS 5 mg
+Rosuvastatin tablets 5mg
+ROSUVASTATIN TABLETS IP
+ROSUVASTATIN TABLETS IP 10 mg
+ROSUVASTATIN TABLETS IP 10 MG
+ROSUVASTATIN TABLETS IP 20 MG
+ROSUVASTATIN TABLETS IP 5 MG
+Rosuvastatin tablets USP 10mg
+ROSUVASTATIN TABLETS USP, 10 MG
+ROSUVASTATIN TABLETS USP, 20 MG
+ROSUVASTATIN TABLETS USP, 40 MG
+ROSUVASTATIN TABLETS USP, 5 MG
+Rosuvastatin Teva Pharma 10mg Film Coated Tablets
+Rosuvastatin Teva Pharma 20mg Film Coated Tablets
+Rosuvastatin Teva Pharma 40mg Film Coated Tablets
+Rosuvastatin Teva Pharma 5mg Film Coated Tablets
+Rosuvastatin Viatris 10 mg
+Rosuvastatin Viatris 20 mg
+Rosuvastatin Viatris 40 mg
+Rosuvastatin Viatris 5 mg
+Rosuvastatin with Ezetimibe Tablets
+Rosuvastatin-DRLA 10 mg
+Rosuvastatin-DRLA 20 mg
+Rosuvastatin-DRLA 40 mg
+Rosuvastatin-DRLA 5 mg
+ROSUVASTATIN-NIKA
+Rosuvastatin, aspirin & clopidogrel tablets.
+ROSUVASTATINA ABC FARMACEUTICI 10 mg COMPRESSE RIVESTITE CON FILM
+ROSUVASTATINA ABC FARMACEUTICI 20 mg COMPRESSE RIVESTITE CON FILM
+ROSUVASTATINA ABC FARMACEUTICI 40 mg COMPRESSE RIVESTITE CON FILM
+ROSUVASTATINA COMBIX 10MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG
+ROSUVASTATINA COMBIX 20MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG
+Rosuvastatina Mylan 10 mg
+Rosuvastatina Mylan 20 mg
+Rosuvastatina Mylan 40mg
+Rosuvastatina Mylan 5 mg
+Rosuvastatina ratiopharm 10mg
+Rosuvastatina ratiopharm 20mg
+Rosuvastatina ratiopharm 40mg
+Rosuvastatina ratiopharm 5mg
+Rosuvastatina Viatris 10 mg
+Rosuvastatina Viatris 20 mg
+Rosuvastatina Viatris 40 mg
+Rosuvastatina Viatris 5 mg
+Rosuvastatine Viatris 10 mg
+Rosuvastatine Viatris 20 mg
+Rosuvastatine Viatris 40 mg
+Rosuvastatine Viatris 5 mg
+ROSUVASTIN 10
+ROSUVASTIN 20
+ROSUVIL-F
+Rosuvor 10mg
+Rosuvor 20mg
+Rosuvor 40mg
+Rosuvor 5 mg
+ROSUVOTIN 20
+ROSUVOTIN 5
+ROSUWIN 10 mg
+ROSUWIN 20 mg
+ROSUWIN 40 mg
+ROSUWIN 5 mg
+Rosuxl 10
+ROSUXL 20
+ROSVATAB
+ROSWIN 10
+ROSWIN 20
+ROSWIN 40
+ROSWIN 5
+Rosys - 10
+Rosys - 5
+Rosytona 30
+Rosytona 60
+ROTA
+ROTAK Eye Drops
+ROTAMIC
+Rotanide 100
+ROTANIDE 200
+ROTASONE 100
+ROTAXIM-1000
+ROTICOX 120 mg FILM-COATED TABLETS
+Roticox 30 mg Film-coated tablets
+ROTICOX 60 mg FILM-COATED TABLETS
+ROTICOX 90 mg FILM-COATED TABLETS
+Rotigotine
+ROULAC
+ROUND GUARD CREAM
+ROVACAP
+ROVACAP FORTE
+ROVACOR 10
+ROVACOR 20
+ROVACOR TABLETS 10 mg
+ROVACOR TABLETS 20 mg
+ROVACOR TABLETS 40 mg
+ROVAFLAM
+ROVAGEL
+ROVALANG
+ROVALGINE TABLET
+ROVALIP 10
+ROVALIP 20MG
+ROVAMET  (Norfloxacin & Metronidazole Suspension)
+ROVAMYCIN FORTE
+ROVAMYCIN FORTE TABLETS
+ROVAPEN
+ROVAPEN DS
+ROVAS
+Rovas-10
+ROVAS-10
+Rovas-20
+ROVAS-20
+ROVASTAT TABLETS
+Rovastin F 5/160
+Rovate Lotion
+ROVATIN - 10
+ROVATIN - 5
+ROVATIN 20
+ROVATIN-10
+ROVATIN-20
+ROVATIN-5
+ROVI-C tablets
+ROVICOLD PLUS
+ROVICOLD PLUS SYRUP
+ROVITE CAPSULES
+ROVITE PLUS CAPSULES
+ROVITE SYRUP
+ROVOR 10
+ROVOR 15
+ROVOR 2.5
+ROVOR 20
+ROWA HB 12+
+ROWA HB12+
+ROWASA
+rowasa 1g
+ROX LC
+ROX-MYCIN
+Roxana STADA 0.075mg Tabletten
+ROXANARI 60 mg
+ROXANIDE-L SUSPENSION VET
+ROXANRI 60 mg
+ROXAPLAT 10
+ROXAPLAT 15
+ROXATOR 10
+ROXATOR 15
+ROXATOR 20
+Roxavid Tablets 10 mg
+Roxavid Tablets 15 mg
+Roxavid Tablets 20 mg
+ROXCIT-A
+ROXEE - 150
+Roxeptin
+Roxeptin 150
+Roxeptin 300
+Roxeptin Kid
+ROXFER
+ROXI
+ROXI GEL
+ROXIBEST 150 TABLETS
+ROXIBEST 150 TABLETS (Export)
+ROXIBID 150
+ROXICEF
+ROXICURE 150
+ROXICURE 300
+Roxid 100 Liquid
+Roxid 150
+Roxid 300
+Roxid 75
+Roxid Drops
+Roxid Kidtab
+Roxid Liquid
+Roxid M
+ROXIEM
+ROXIFIZ-150
+ROXIKA-150
+Roxil ? L DS
+ROXIM
+Roximax-150 Tablets
+ROXIMCZ
+ROXIMCZ-250
+Roximol
+ROXIN TABLETS
+ROXINET 125 ORAL SUSPENSION
+ROXINET 250
+ROXINET 500
+Roxinga-150
+ROXISAN 250
+ROXISAN 500
+Roxithromycin  Suspension
+Roxithromycin & Ambroxol Hydrochloride Tablets
+Roxithromycin & Ambroxol tablets
+ROXITHROMYCIN 150 mg TABLETS
+Roxithromycin 150mg Tablets
+Roxithromycin 300mg Tablets
+ROXITHROMYCIN TABLET IP 150MG
+Roxithromycin Tablets 150 mg
+Roxithromycin Tablets 150 mg  ROXY-150
+Roxithromycin Tablets 300 mg
+Roxithromycin Tablets 300 mg (ROXYL-300)
+Roxithromycin Tablets IP
+Roxithromycin Tablets IP 150 mg
+ROXITHROMYCIN TABLETS IP 150 mg
+ROXITHROMYCIN ZYDUS 150MG TABLETS
+ROXITHROMYCINE ZYDUS 150mg, COM PRIMES PELLICULES
+ROXITHROMYCINE ZYDUS 150mg, COMPRIMÉS PELLICULÉS
+Roxithrosia -150   Tab
+ROXIVISTA
+ROXIZIM 150
+ROXL
+Roxone 2 G
+Roxone S
+ROXORIG
+ROXSET 150 TABLETS
+ROXSET-150
+ROXTIL
+ROXY-M
+ROXY-M KID
+ROXYLIFE
+ROXYLOL
+ROXZY-150
+ROYACORT-MIXI CREAM
+ROYAL
+ROYAL CIPRO VITA TABLETS
+ROYAL CREAM
+Royal Extra
+ROYAL EXTRA SPRAY
+Royal Extra Tablets
+ROYAL FACE CREAM
+ROYAL ORIGINAL CHEST AND LUNG
+Royal Visc 2.4 %
+ROYAL X TABLETS
+Royal-225
+ROYAL-5
+ROYAL-XX Tablets
+ROYALE ,AMITRIPTYLINE JONCINE, AQUATRYP
+ROYALE BENZHEXOL
+ROYALE CLOZAPINE ?100
+ROYALE CLOZAPINE ?25
+ROYALE CPM
+ROYALE OLANZAPINE ? 10
+ROYALE OLANZAPINE ? 5
+ROYFEX PAEDIATRIC SYRUP
+Royomol
+ROYTAP-DSR
+Rozagold 10
+Rozagold 20
+ROZAKET
+ROZALIP 10
+ROZALIP 5
+ROZALIP-20
+ROZASTAT 10
+ROZASTAT 20
+ROZASTAT-10
+ROZASTAT-20
+Rozat  40
+Rozat  5
+Rozat 10
+ROZAT 10
+Rozat 20
+ROZAT 20
+ROZAT 40
+ROZAT 5
+ROZAT DRL
+ROZATOR - 10
+ROZATOR - 5
+Rozavel 10
+Rozavel 20
+Rozavel 40
+Rozavel 5
+Rozavel A
+Rozavel A 150
+Rozavel EZ
+Rozavel F
+Rozavel F 20
+Rozavel F 5
+ROZBIO 10
+ROZBIO 20
+ROZBIO 40
+ROZBIO 5
+ROZDAY 10
+ROZDAY 20
+Rozen-20 Tablets
+Rozen-5 Tablets
+ROZEX GEL 0.75 % w/w
+ROZIM - 10
+ROZIM 20
+ROZLIPTIN 20
+ROZLIPTIN 40
+ROZMIN 250
+ROZMIN 500
+ROZO 20
+ROZO 40
+ROZTOR 10
+ROZTOR 20
+ROZUACE 20
+ROZUCOR - 10
+ROZUCOR - 20
+ROZUCOR - 5
+Rozucor-40
+Rozudoc 10
+Rozudoc 20
+Rozudoc 40
+Rozudoc 5
+Rozuplatt
+ROZUSTOR 10
+ROZUSTOR 20
+ROZUSTOR F  10/160 (For Export)
+ROZUSTOR F  5/160 (For Export)
+Rozustor F 10/145 (For Export )
+Rozustor F 10/67 (For Export )
+Rozustor F 5/145 (For Export
+Rozustor F 5/67 (For Export)
+RPENAM-1g
+RPSUBEST 5
+RPZ-15
+RRB 10
+RRB 15
+RS-60
+RS-COUGH
+RSI-BALTHANE
+RTEYMAYTHAR / ARTEMETHER & LUMEFANTRINE TABLETS
+RUBIDAB-10 INJECTION
+RUBIDAB-50 INJECTION
+RUBIDOX 50
+Rubigel
+RUBILIP
+RUBILONG
+RUBINAT 20mg
+RUBINAT 50
+Rubired
+Rubraplex (Iron and Folic Acid Elixer)
+Rubrodex Sterile Eye Drops
+Ruby
+RUCAINE
+RUCEFDOL 125
+RUCEFDOL 250
+RUCEFDOL 500
+RUCOLD
+RUDAKOL EXTENDED RELEASE  CAPSULES 200mg
+Rudoxil
+RUFANT PLUS
+Rufedol Forte
+RUFEDOL NOUVELLE TABLET
+RUFEDOL NOVA TABLETS
+RUFEDOL PLUS NOUVELLE TABLET
+RUFEDOL PLUS NOVA TABLET
+RUFEDOL PLUS TABLETS
+RUFEDOL TABLET
+RUFEN-200
+RUFEN-400
+RUFENAC 100 SR
+RUFENAC GEL
+RUFENAC MR
+RUFENAC-50
+RUFIZA 100
+RUFIZA 400
+RUFIZA 50
+RUFTUF
+RUFTUF CREAM
+RUGEN Eye/Ear Drops
+RUGESIC GEL
+RULICIN (For export)
+RULTIN-150
+RULTIN-150 Tablets
+RULTIN-300
+RUMACID-100
+RUMACID-50
+RUMADOL
+RUMAGESIC
+RUMAKIND
+Rumalef 10
+Rumalef 20
+RUMANIM FORTE
+RUMAQUIN-H TABLET
+RUMARIN SPRAY(FOURTH BRAND)
+RUMATIK
+RUMATOL-P
+RUMILE 1.25 mg CAPSULES
+RUMILE 10 mg CAPSULES
+RUMILE 2.5 mg CAPSULES
+RUMILE 5 mg CAPSULES
+RUMOL
+Rumol-D Gel
+RUNATE 120
+Runate 180
+RUNATE 30
+RUNATE 60
+Runbugz
+Rupatadine Fumarate
+Ruqcof-DX Syrup
+RUSOCON 10 mg FILM-COATED TABLETS
+Rusoject
+Rusoul Syrup
+Rustat
+RUTHER
+RUTIBA Drops
+RUTRA 0.5 mg TABLETS
+RUTRA 1 mg TABLETS
+RUTRA 2 mg TABLETS
+RUTRA 3 mg TABLETS
+RUTRA 4 mg TABLETS
+RUVIT-M
+Ruzasafe 1gm
+RVA SULF
+RVASULF OINTMENT
+RVN 10
+RVN 5
+RVS-10
+RVS-5
+RWORM
+RX SIDIAFED PLUS TABLETS
+RXSUDEFED PLUS
+Rxtor 10
+Rxtor 20
+Rxtor 40
+Rxtor 5
+RYBESONE
+Rycarfa Flavour 100mg
+Rycarfa Flavour 20mg
+RYCEF-125 SUSPENSION
+RYCEF-250 SUSPENSION
+RYCEF-500
+RYKOF KID SYRUP
+RYKOF-A SYRUP
+RYKOF-P SYRUP
+RYMSOR
+RYTHMOL -150 mg
+RYTHMOL -300 mg
+RYTHRO-500

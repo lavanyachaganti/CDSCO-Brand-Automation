@@ -1,0 +1,426 @@
+Q -CEPH 500
+Q Ceph 250
+Q Ceph 500
+Q-Act
+Q-Act Plus
+Q-Amlodipine 10 mg
+Q-Amlodipine 5 mg
+Q-CEPH 250
+Q-DERM CREAM
+Q-Mind 100
+Q-MIND 100
+Q-Mind 25
+Q-Mind 50
+Q-Mind SR 100
+Q-MIND SR 100
+Q-Mind SR 200
+Q-MIND SR 200
+Q-Mind SR 300
+Q-MIND SR 300
+Q-Mind SR 400
+Q-MIND SR 400
+Q-Mind SR 50
+Q-MIND SR 50
+Q-PIN 25
+Q-PIN 50
+Q-PIN SR-100
+Q-PIN SR-200
+Q-PIN SR-300
+Q-PIN SR-400
+Q-PIN SR-50
+Q-SAR 100
+Q-Soft 100TM Capsules
+Q-TIB
+Q-Topiramate 100 mg
+Q-Topiramate 200 mg
+Q-Topiramate 25 mg
+Q-Topiramate 50 mg
+Q-TRANZ
+Q-ZONE
+Q9
+QATTIQ
+QATTIQ 1
+QCEPH 1.0 GM
+QCIP
+QCIP-500
+QDMRD 200
+QEST 20
+QFINAC GEL
+QFINAC SR 100
+QFINEC SR 100
+QGERON-XT
+QIMORAL FORTE
+Qinan Suspension
+QINAN SUSPENSION (EXPORT)
+Qinarsol ? 300
+QINOFLOX
+QLOCAM 10 mg TABLETS
+QLOCAM 5 mg CAPSULES
+QMOXY
+QNAZOLE 200
+QNAZOLE 400
+QNAZOLE GEL
+QNAZOLE PLUS GEL
+QNAZOLE SUSPENSION
+Qnoliv
+QP-TONE
+Qpcal 30
+QPCAL tofi
+QPCID
+QPCID LA
+QPCID MINT
+QPFATE
+QPFATE-O
+QPHEN 200
+QPTONE RED
+QRAB-DSR
+QRANID 75 SYRUP
+QRANID-150
+QRANID-300
+QRIC
+QSM Suspension
+QSM-300 Tablet
+Qsoft 100
+QST 100
+QST 300 MALACIDE
+QST 600
+QTAX 1.0 GM
+Quace Eczema Cream
+Quace Eczema Ointment
+QUADCARE CREAM
+Quaderm Cream
+Quadmax
+Quadriderm  RF Cream
+Quadrimune
+QUADTAB
+Qualcet
+QUALDEAL
+QUALI - STATIN 20 MG (For Philippines market only)
+QUALIDERM CREAM / BETAMETHASONE + GENTAMICIN + TOLNAFTATE + IODOCHLORHYDROXYQUINOLINE CREAM
+QUALIMEFE
+Quall Eczema Cream
+Quanil Tablets 500 mg
+QUAT-RENA 4
+QUATRENA 4
+QUBOL
+QUBRAN-250
+QUBRAN-500
+Qudict
+QUEBILOL-5
+Quedute 0.5 mg
+QUEEKON
+Queenolar-150
+Queenolar-300
+Queenolar-600
+QUEENTESSY ANTI STRETCH MARKS
+Quekline
+QUEKLINE
+Quel 100
+Quel 200
+Quel 25
+Quel 50
+Quel SR 100
+Quel SR 200
+Quel SR 300
+Quel SR 400
+Quel SR 50
+Quell
+QUEMASYL
+QUENOTRON GEL
+Queopine
+QUEOPINE
+QUEST 10
+QUETACT 100 mg
+QUETACT 200 mg
+QUETACT 25 mg
+Quetapel 100
+Quetapel 100mg
+Quetapel 150
+Quetapel 200
+Quetapel 200mg
+Quetapel 25
+Quetapel 25mg
+Quetapel 300
+Quetapel 300mg
+QUETIA 100
+QUETIA 200
+QUETIA 25
+QUETIA 300
+Quetiacept 25
+Quetiacept 50
+Quetianar
+QUETIAPHI LP
+Quetiapin beta 100 mg Filmtabletten
+Quetiapin beta 200 mg Filmtabletten
+Quetiapin beta 25 mg Filmtabletten
+Quetiapin beta 25mg Filmtabletten
+Quetiapin beta 300 mg Filmtabletten
+QUETIAPIN HEUMANN 150 mg FILMTABLETTEN
+Quetiapin Pfizer 100 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Quetiapin Pfizer 200 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Quetiapin Pfizer 25 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+Quetiapin Pfizer 300 mg film-coated tablets (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINA AUROBINDO 100 mg comprimidos recubiertos con pelicula EFG (For Laboratorios Aurobindo, S.L)
+QUETIAPINA Aurobindo 100mg comprimido revestido Por Pelicula (For Aurobindo Pharma-Portugal)
+QUETIAPINA Aurobindo 150mg comprimido revestido Por Pelicula (For Aurobindo Pharma-Portugal)
+QUETIAPINA AUROBINDO 200 mg comprimidos recubiertos con pelicula EFG (For Laboratorios Aurobindo, S.L)
+QUETIAPINA Aurobindo 200mg comprimido revestido Por Pelicula (For Aurobindo Pharma-Portugal)
+QUETIAPINA AUROBINDO 25 mg comprimidos recubiertos con pelicula EFG (For Laboratorios Aurobindo, S.L)
+QUETIAPINA Aurobindo 25mg comprimido revestido Por Pelicula (For Aurobindo Pharma-Portugal)
+QUETIAPINA AUROBINDO 300 mg comprimidos recubiertos con pelicula EFG (For Laboratorios Aurobindo, S.L)
+QUETIAPINA Aurobindo 300mg comprimido revestido Por Pelicula (For Aurobindo Pharma-Portugal)
+Quetiapina Pfizer  (For PFIZER Asia Manufacturing Ltd)
+Quetiapina Pfizer (For PFIZER Asia Manufacturing Ltd)
+Quetiapine  Hemifumarate
+Quetiapine - DRLA 200 mg
+Quetiapine DRLA 100 mg
+Quetiapine DRLA 200 mg
+Quetiapine DRLA 25 mg
+Quetiapine DRLA 300 mg
+Quetiapine Fumarate
+QUETIAPINE FUMARATE
+Quetiapine Fumarate  Inhouse
+Quetiapine Fumarate (Sustained Release) 100mg Tablets
+Quetiapine Fumarate (Sustained Release) 200mg Tablets
+Quetiapine Fumarate (Sustained Release) 300mg Tablets
+Quetiapine Fumarate (Sustained Release) 400mg Tablets
+Quetiapine Fumarate (Sustained Release) 50mg Tablets
+Quetiapine Fumarate 100mg Tablets
+Quetiapine Fumarate 200mg Tablets
+Quetiapine Fumarate 25mg Tablets
+Quetiapine Fumarate 300mg Tablets
+Quetiapine Fumarate 50mg Tablets
+QUETIAPINE FUMARATE IP
+QUETIAPINE FUMARATE Ph.Eur.
+Quetiapine Fumarate Prolonged Release Tablets 150 mg
+Quetiapine Fumarate Prolonged Release Tablets 200 mg
+Quetiapine Fumarate Prolonged Release Tablets 300 mg
+Quetiapine Fumarate Prolonged Release Tablets 400 mg
+Quetiapine Fumarate Prolonged Release Tablets 50 mg
+Quetiapine Fumarate Tablets 100 / 200 / 300 mg
+QUETIAPINE FUMARATE USP
+Quetiapine Fumarate USP for Export
+Quetiapine Hemifumarate Inhouse
+Quetiapine Hemifumarate IP
+Quetiapine Pfizer 100 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE PFIZER 100 mg (For PFIZER Asia Manufacturing Ltd)
+Quetiapine Pfizer 150 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE PFIZER 150 mg (For PFIZER Asia Manufacturing Ltd)
+Quetiapine Pfizer 200 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE PFIZER 200 mg (For PFIZER Asia Manufacturing Ltd)
+Quetiapine Pfizer 25 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE PFIZER 25 mg (For PFIZER Asia Manufacturing Ltd)
+Quetiapine Pfizer 300 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE PFIZER 300 mg (For PFIZER Asia Manufacturing Ltd)
+QUETIAPINE TABLETS 100MG ?ZYDUS?
+QUETIAPINE TABLETS 200MG ?ZYDUS?
+QUETIAPINE TABLETS 25MG ?ZYDUS?
+QUETIAPINE TABLETS IP
+Quetiapine Tablets USP 100 mg
+Quetiapine Tablets USP 200 mg
+Quetiapine Tablets USP 25 mg
+Quetiapine-DRLA  100mg
+Quetiapine-DRLA  25mg
+Quetiapine-DRLA  300mg
+Quetiapine-Hormosan 100mg Filmtabletten
+Quetiapine-Hormosan 200mg Filmtabletten
+Quetiapine-Hormosan 25mg Filmtabletten
+Quetiapine-Hormosan 300mg Filmtabletten
+Quetkare
+QUETKARE
+QUICK RELIVER
+QUICK RELIVER SPRAY
+QUICK TABLETS
+QUICKCID
+QUICKTRA 15 mg	(For PFIZER Asia Manufacturing Ltd)
+QUICKTRA 15 mg   (For PFIZER Asia Manufacturing Ltd)
+Quicktra 15 mg scored tablets (For PFIZER Asia Manufacturing Ltd)
+QUICKTRA 7.5 mg	  (For PFIZER Asia Manufacturing Ltd)
+QUICKTRA 7.5 mg	(For PFIZER Asia Manufacturing Ltd)
+Quicktra 7.5 mg scored tablets (For PFIZER Asia Manufacturing Ltd)
+QUICLOX 500
+QUICLOX DS
+QUIK APETI TABLETS
+QUILLA TR. B.P.
+QUIMIN-300
+QUIMIN-500
+Quimodia Cream 5 %
+QUINADINE
+QUINAFIT ? H 10 + 12.5
+QUINAFIT ? H 20+12.5
+QUINAFIT ? H 20+25
+QUINAFIT 10
+QUINAFIT 20
+QUINAFIT 40
+QUINAFIT 5
+QUINAMIN
+QUINAMIN PLUS
+Quinapril and Hydrochlorothiazide Tablets USP, 10+12.5mg.
+Quinapril and Hydrochlorothiazide Tablets USP, 20+12.5mg.
+Quinapril and Hydrochlorothiazide Tablets USP, 20+25mg.
+QUINAPRIL GENERICHEALTH 10MG
+QUINAPRIL GENERICHEALTH 20MG
+QUINAPRIL GENERICHEALTH 5MG
+QUINAPRIL-DP 10 MG
+QUINAPRIL-DP 20 MG
+QUINAPRIL-GA 10MG
+QUINAPRIL-GA 20MG
+QUINAPRIL-GA 5MG
+Quinapyramine Injection (Therapeutic) B.Vet.C. (For Veterinary Use Only)
+Quinapyramine Sulphate & Quinapyramine Chloride for Injection (Prophylactic) 2.5g (Vet.)
+QUINAPYRAMINE SULPHATE AND QUINAPYRAMINE CHLORIDE INJECTION
+QUINAPYRAMINE SULPHATE FOR INJECTION   B.Vet.C
+QUINAX 300
+QUINDEX -DPP -40/320
+QUINEMED
+QUINEX
+QUINEXT
+Quinflox Tablets
+QUINGLY
+QUINGYL
+QUINI-300
+QUINIDO
+QUINIKANT 300
+QUINIL 300
+QUINIMAS
+QUININE
+QUININE 300
+QUININE 300MG TABLET
+QUININE 300MG TABLETS
+QUININE DIHYDROCHLORIDE BP
+Quinine Dihydrochloride Injection
+QUININE DIHYDROCHLORIDE INJECTION I.P.
+QUININE DIHYDROCHLORIDE IP
+Quinine Dihydrochloride Sterile Concentrate BP
+Quinine Dihydrochloride Sterile Concentrate BP 100mg/ml
+Quinine Dihydrochloride Sterile Concentrate BP 200mg/ml
+Quinine Dihydrochloride Sterile Concentrate BP 300mg/ml
+QUININE HYDROCHLORIDE BP
+QUININE HYDROCHLORIDE EP
+QUININE MERCK INJECTION
+QUININE SULFATE EP
+QUININE SULFATE TABLETS BP
+Quinine Sulfate Tablets USP 200mg
+Quinine Sulfate Tablets USP 300mg
+QUININE SULFATE USP
+QUININE SULPHATE BP
+QUININE SULPHATE IP
+Quinine Sulphate Oral Suspension 100mg/5ml
+Quinine Sulphate Suppositories 100 mg
+Quinine Sulphate Suppositories 100 mg - QUINIRON
+Quinine Sulphate Suppositories 100 mg - QUINOX
+QUININE SULPHATE TABLET
+QUININE SULPHATE TABLETS 300MG
+Quinine Sulphate Tablets BP  /  IP 300 mg
+Quinine Sulphate Tablets BP 100mg
+Quinine Sulphate Tablets BP 200mg
+Quinine Sulphate Tablets BP 300mg
+Quinine Sulphate Tablets BP 500mg
+Quininga
+Quiniodochlor Tablets IP
+QUINISE-300
+QUINISHAL 600
+QUINMEC ? 250
+Quinobid Eye Drops
+QUINOCIP
+QUINOCIP 750
+QUINOFLOX 500
+QUINOG
+Quinogen-500
+Quinomac 300
+QUINONEG 500
+QUINORIC 200mg film coated Tablets
+Quinosufit  Eye Drops
+Quinothix- 750
+Quinox
+Quinox-250
+Quinox-500
+Quinox-750
+QuinRocin Oral Solution 10%
+QuinRocin Oral Solution 20%
+QUINS-C 250 Tablet
+QUINS-C TABLET
+QUINTANA
+QUINTANA 10
+Quintana 5
+QUINTANA 5
+QUINTOR - 500
+QUIPENEM  500 mg
+QUIPENEM 1g
+QUIPINE  100 mg
+QUIPINE  300 mg
+Quipine 200 mg
+QUIPINE 200 mg
+QUITIDE 100
+QUITIDE 25
+QUITIDE 300
+QUIZIL 500
+QUIZOPINA
+QULANTA
+QULANTA  FORTE
+QULCK ACTION
+Quleb Suspension
+Qupen
+QUPEN INJECTION
+QUPHATE
+QUPHATE-500
+Qupigesic Injection
+Quradic Aktiv Gel
+Quradic Kid Tablets
+Quradic Tablets
+Quragesic Aktivo Gel
+Quragesic Kid Tablets
+Quragesic Kiddo 250 Suspension
+Quragesic Kiddo Lite 250 Suspension
+Quragesic Tablets
+Quramax Aktiv Gel
+Quramax Aktivo Gel
+Quramax Extra Tablets
+Quramax Kid Tablets
+Quramax Kiddo 160 Suspension
+Quramax Kiddo 250 Suspension
+Quramax Tablets
+Quramax Vitalong Capsules
+Qurazit 250 Capsules
+Qurazit 500 Capsules
+Qurazit Suspension
+Qure Cream
+QURE-OZ
+Qureazi 100 DT Tablets
+Qureazi 250
+Qureprazole
+Qureprazole Tablets
+Qureprazole-D Tablets
+Qurerab Tablet
+Qurerab-D Tablets
+QUROBION
+Qutan SR 100
+Qutan SR 200
+Qutan SR 300
+QUTAN SR 400
+Qutan SR 50
+Qutan-100
+Qutan-200
+Qutan-25
+Qutan-300
+Qutan-50
+QUTI-100
+Qutipin 100
+Qutipin 200
+Qutipin 25
+Qutipin 300
+Qutipin 50
+Qutipin SR 100
+Qutipin SR 200
+Qutipin SR 300
+Qutipin SR 400
+Qutipin SR 50
+QUZIL 125
+QUZIL 250
+QWADERM CREAM
+QWAIT0.25
+QWAIT0.5
+QWAIT1
+QWEB-25 QWEB-50 & QWEB-100
+QZIT-250
+QZIT-500
